@@ -1,0 +1,201 @@
+{
+  "kind": "Extra Bills and Safety Checks",
+  "id": "safety",
+  "about": "Aventura",
+  "scope": "place",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "106",
+    "words": "condos for sale in Aventura whose sellers wrote about an extra bill from the building",
+    "when": "Now, Nov 27, 6:00 PM"
+  },
+  "facts": [
+    {
+      "what": "Condos for sale",
+      "value": "1,041"
+    },
+    {
+      "what": "Sellers wrote about an extra bill from the building",
+      "value": "106"
+    },
+    {
+      "what": "Extra bill: Already paid off",
+      "value": "36"
+    },
+    {
+      "what": "Extra bill: Seller will pay it",
+      "value": "24"
+    },
+    {
+      "what": "Extra bill: None",
+      "value": "22"
+    },
+    {
+      "what": "Extra bill: Still being charged",
+      "value": "15"
+    },
+    {
+      "what": "Extra bill: Not clear",
+      "value": "4"
+    },
+    {
+      "what": "Extra bill: Buyer takes it over",
+      "value": "3"
+    },
+    {
+      "what": "Extra bill: Something else",
+      "value": "2"
+    },
+    {
+      "what": "Sellers wrote about the safety check",
+      "value": "60"
+    },
+    {
+      "what": "Safety check: Passed",
+      "value": "39"
+    },
+    {
+      "what": "Safety check: Not clear",
+      "value": "15"
+    },
+    {
+      "what": "Safety check: Under way",
+      "value": "6"
+    },
+    {
+      "what": "Sellers wrote about savings for repairs",
+      "value": "34"
+    },
+    {
+      "what": "Savings for repairs: Has savings",
+      "value": "25"
+    },
+    {
+      "what": "Savings for repairs: Fully funded",
+      "value": "9"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "cover",
+      "big": "106",
+      "headline": "Sellers of 106 condos wrote about an extra bill",
+      "under": "Aventura · Nov 27 · What the seller wrote, not a checked fact",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "bars",
+      "big": null,
+      "headline": "What they wrote about the extra bill",
+      "under": "Every answer, with its count",
+      "bars": [
+        {
+          "label": "Already paid off",
+          "value": "36"
+        },
+        {
+          "label": "Seller will pay it",
+          "value": "24"
+        },
+        {
+          "label": "None",
+          "value": "22"
+        },
+        {
+          "label": "Still being charged",
+          "value": "15"
+        },
+        {
+          "label": "Not clear",
+          "value": "4"
+        },
+        {
+          "label": "Buyer takes it over",
+          "value": "3"
+        },
+        {
+          "label": "Something else",
+          "value": "2"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "bars",
+      "big": null,
+      "headline": "What they wrote about the safety check",
+      "under": "Sellers of 60 condos wrote about it",
+      "bars": [
+        {
+          "label": "Passed",
+          "value": "39"
+        },
+        {
+          "label": "Not clear",
+          "value": "15"
+        },
+        {
+          "label": "Under way",
+          "value": "6"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 4,
+      "kind": "number",
+      "big": "1,041",
+      "headline": "1,041 condos are for sale in Aventura",
+      "under": "A seller who wrote nothing has not said “none”",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 5,
+      "kind": "cta",
+      "big": null,
+      "headline": "See what sellers wrote, building by building",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "106",
+    "headline": "sellers wrote about an extra bill",
+    "under": "Aventura · every answer, with its count"
+  },
+  "caption": {},
+  "small_print": "What sellers wrote in their own descriptions, counted Nov 27, 6:00 PM. Not a checked fact. Based on information from the Miami MLS.",
+  "numbers_it_may_use": [
+    "1,041",
+    "106",
+    "36",
+    "24",
+    "22",
+    "15",
+    "4",
+    "3",
+    "2",
+    "60",
+    "39",
+    "6",
+    "34",
+    "25",
+    "9",
+    "Nov 27",
+    "6:00 PM",
+    "7",
+    "40",
+    "50"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "kind": "New Tower Watch",
+  "id": "towers",
+  "about": "Aventura",
+  "scope": "place",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "0",
+    "words": "homes for sale in new Aventura towers",
+    "when": "Now, Nov 27, 6:00 PM"
+  },
+  "facts": [
+    {
+      "what": "Buildings built or due in 2025 or later, with homes on the market",
+      "value": "0"
+    },
+    {
+      "what": "Homes for sale in them",
+      "value": "0"
+    },
+    {
+      "what": "Homes for rent in them",
+      "value": "0"
+    },
+    {
+      "what": "Homes for sale",
+      "value": "1,091"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "cover",
+      "big": "0",
+      "headline": "0 homes for sale in new Aventura towers",
+      "under": "0 buildings built or due in 2025 or later · Nov 27",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "number",
+      "big": "0",
+      "headline": "0 homes in these towers are for rent",
+      "under": "In a new tower, the builder may still be selling",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "cta",
+      "big": null,
+      "headline": "See every new building on our Aventura page",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "0",
+    "headline": "homes for sale in new Aventura towers",
+    "under": "0 buildings built or due in 2025 or later · Nov 27"
+  },
+  "caption": {},
+  "small_print": "Based on information from the Miami MLS as of Nov 27, 6:00 PM.",
+  "numbers_it_may_use": [
+    "0",
+    "2025",
+    "1,091",
+    "Nov 27",
+    "6:00 PM",
+    "7",
+    "Nov 6–12",
+    "Nov 13–19",
+    "Nov 20–26",
+    "Nov 20",
+    "Nov 26"
+  ]
+}

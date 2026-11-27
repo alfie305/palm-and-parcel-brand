@@ -1,0 +1,158 @@
+{
+  "kind": "Building Spotlight",
+  "id": "building",
+  "about": "Castle Beach Club",
+  "scope": "building",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "30",
+    "words": "of its 547 homes are for sale",
+    "when": "Now, Nov 27, 6:00 PM"
+  },
+  "facts": [
+    {
+      "what": "Homes for sale",
+      "value": "30"
+    },
+    {
+      "what": "Homes in the building",
+      "value": "547"
+    },
+    {
+      "what": "Half of the homes for sale ask",
+      "value": "$425,000 or less"
+    },
+    {
+      "what": "Lowered the price",
+      "value": "1"
+    },
+    {
+      "what": "Came up for sale",
+      "value": "1"
+    },
+    {
+      "what": "For sale on Nov 13",
+      "value": "29"
+    },
+    {
+      "what": "For sale on Nov 27",
+      "value": "30"
+    },
+    {
+      "what": "Studios for sale",
+      "value": "23"
+    },
+    {
+      "what": "One bedroom",
+      "value": "3"
+    },
+    {
+      "what": "Two bedrooms",
+      "value": "2"
+    },
+    {
+      "what": "Three bedrooms or more",
+      "value": "2"
+    },
+    {
+      "what": "Homes for rent",
+      "value": "2"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "grid",
+      "big": "30",
+      "headline": "30 of its 547 homes are for sale",
+      "under": "Castle Beach Club · Nov 27",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "bars",
+      "big": null,
+      "headline": "What’s for sale, by bedrooms",
+      "under": "Studios 23 · 1 bed 3 · 2 beds 2 · 3 or more 2",
+      "bars": [
+        {
+          "label": "Studios",
+          "value": "23"
+        },
+        {
+          "label": "1 bed",
+          "value": "3"
+        },
+        {
+          "label": "2 beds",
+          "value": "2"
+        },
+        {
+          "label": "3 or more",
+          "value": "2"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "number",
+      "big": "$425,000",
+      "headline": "Half ask $425,000 or less",
+      "under": "Among the 30 homes for sale",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 4,
+      "kind": "number",
+      "big": "2",
+      "headline": "2 homes for rent",
+      "under": "Open now",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 5,
+      "kind": "cta",
+      "big": null,
+      "headline": "See every home in the building",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "30",
+    "headline": "of its 547 homes are for sale",
+    "under": "Castle Beach Club · Nov 27"
+  },
+  "caption": {},
+  "small_print": "Based on information from the Miami MLS as of Nov 27, 6:00 PM. Homes in the building: the Miami-Dade County property roll.",
+  "numbers_it_may_use": [
+    "30",
+    "547",
+    "$425,000",
+    "1",
+    "29",
+    "23",
+    "3",
+    "1 bed",
+    "2",
+    "2 beds",
+    "3 or more",
+    "Nov 27",
+    "6:00 PM",
+    "7",
+    "Nov 6–12",
+    "Nov 13–19",
+    "Nov 20–26",
+    "Nov 13"
+  ]
+}

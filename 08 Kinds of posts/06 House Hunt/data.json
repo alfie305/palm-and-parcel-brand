@@ -1,0 +1,139 @@
+{
+  "kind": "House Hunt",
+  "id": "house",
+  "about": "Aventura",
+  "scope": "place",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "13",
+    "words": "houses for sale in Aventura",
+    "when": "Now, Nov 27, 6:00 PM"
+  },
+  "facts": [
+    {
+      "what": "Houses for sale",
+      "value": "13"
+    },
+    {
+      "what": "Half ask",
+      "value": "$2,325,000 or less"
+    },
+    {
+      "what": "Half have been for sale",
+      "value": "138 days or less"
+    },
+    {
+      "what": "Came up for sale",
+      "value": "0"
+    },
+    {
+      "what": "Came up for sale, the week before",
+      "value": "0"
+    },
+    {
+      "what": "Lowered the price",
+      "value": "0"
+    },
+    {
+      "what": "Lowered the price, the week before",
+      "value": "0"
+    },
+    {
+      "what": "Half of the sellers list a yearly tax bill of",
+      "value": "$16,756 or less"
+    },
+    {
+      "what": "Three bedrooms or more for sale",
+      "value": "13"
+    },
+    {
+      "what": "Half of the three-bedrooms and up ask",
+      "value": "$2,325,000 or less"
+    },
+    {
+      "what": "Houses for sale on Nov 5",
+      "value": "14"
+    },
+    {
+      "what": "Half asked, on Nov 5",
+      "value": "$2,095,000 or less"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "cover",
+      "big": "13",
+      "headline": "13 houses are for sale in Aventura right now",
+      "under": "Aventura · Nov 27",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "number",
+      "big": "$2,325,000",
+      "headline": "Half ask $2,325,000 or less",
+      "under": "Among the 13 houses for sale",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "number",
+      "big": "138",
+      "headline": "Half have been for sale 138 days or less",
+      "under": "Aventura · Nov 27",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 4,
+      "kind": "number",
+      "big": "$16,756",
+      "headline": "Half of the sellers list a tax bill of $16,756 or less",
+      "under": "That’s the seller’s bill for a year. A new owner’s can be higher.",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 5,
+      "kind": "cta",
+      "big": null,
+      "headline": "See them all on our Aventura page",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "13",
+    "headline": "houses for sale in Aventura",
+    "under": "Aventura · Nov 27"
+  },
+  "caption": {},
+  "small_print": "Based on information from the Miami MLS as of Nov 27, 6:00 PM.",
+  "numbers_it_may_use": [
+    "13",
+    "$2,325,000",
+    "138",
+    "0",
+    "$16,756",
+    "14",
+    "$2,095,000",
+    "Nov 27",
+    "6:00 PM",
+    "7",
+    "Nov 6–12",
+    "Nov 13–19",
+    "Nov 20–26",
+    "Nov 20",
+    "Nov 26",
+    "Nov 5"
+  ]
+}

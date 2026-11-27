@@ -1,0 +1,125 @@
+{
+  "kind": "The Real Tax",
+  "id": "tax",
+  "about": "Aventura",
+  "scope": "place",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "$82",
+    "words": "or less for each $100 on the seller’s tax bill: half of 1,050 homes for sale in Aventura",
+    "when": "Our estimate for 2027, counted Nov 27"
+  },
+  "facts": [
+    {
+      "what": "Homes for sale compared",
+      "value": "1,050"
+    },
+    {
+      "what": "A buyer who will live there: for each $100 on the seller’s bill, half would pay",
+      "value": "$82 or less"
+    },
+    {
+      "what": "Would pay less than the seller",
+      "value": "704"
+    },
+    {
+      "what": "Would pay at least double",
+      "value": "45"
+    },
+    {
+      "what": "A second home or a rental: for each $100, half would pay",
+      "value": "$110 or less"
+    },
+    {
+      "what": "A second home or a rental: would pay at least double",
+      "value": "96"
+    },
+    {
+      "what": "Half of the sellers’ listed yearly bills are",
+      "value": "$5,352 or less"
+    },
+    {
+      "what": "Homes for sale",
+      "value": "1,091"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "cover",
+      "big": "$82",
+      "headline": "For each $100 the seller paid, half would pay $82 or less",
+      "under": "A buyer who will live there · Aventura · our 2027 estimate",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "number",
+      "big": "45",
+      "headline": "45 of 1,050 would pay at least double",
+      "under": "When a home sells, the county resets its tax value",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "number",
+      "big": "$110",
+      "headline": "A second home: $110 or less for each $100",
+      "under": "No homestead break. 96 would at least double.",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 4,
+      "kind": "number",
+      "big": "$5,352",
+      "headline": "Half of the sellers list a bill of $5,352 or less",
+      "under": "An estimate, not a bill. It uses the asking price.",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 5,
+      "kind": "cta",
+      "big": null,
+      "headline": "Ask Alfie what the tax could be on a home you like",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "$82",
+    "headline": "or less for each $100 the seller paid",
+    "under": "A buyer who will live there · Aventura · our 2027 estimate"
+  },
+  "caption": {},
+  "small_print": "An estimate, not a bill. It uses the asking price. The homestead break’s final rules wait on the 2027 Legislature. Based on information from the Miami MLS as of Nov 27, 6:00 PM.",
+  "numbers_it_may_use": [
+    "1,050",
+    "$82",
+    "$100",
+    "2027",
+    "704",
+    "45",
+    "$110",
+    "96",
+    "$5,352",
+    "1,091",
+    "Nov 27",
+    "6:00 PM",
+    "7",
+    "Nov 6–12",
+    "Nov 13–19",
+    "Nov 20–26",
+    "Nov 20",
+    "Nov 26"
+  ]
+}

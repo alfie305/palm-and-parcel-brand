@@ -1,0 +1,200 @@
+{
+  "kind": "Below the Building",
+  "id": "below",
+  "about": "Miami-Dade and Broward",
+  "scope": "region",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "698",
+    "words": "condos for sale in Miami-Dade and Broward asking 15% or more under their own building",
+    "when": "Now, Nov 27, 6:00 PM"
+  },
+  "facts": [
+    {
+      "what": "Condos for sale asking 15% or more under their own building",
+      "value": "698"
+    },
+    {
+      "what": "Of them: lowered the price twice or more, or ask 10% or more under their first price",
+      "value": "181"
+    },
+    {
+      "what": "Condos for rent asking 12% or more under their own building",
+      "value": "342"
+    },
+    {
+      "what": "Homes for rent that lowered the rent 30 days or more after coming up",
+      "value": "2,507"
+    },
+    {
+      "what": "Price cuts are counted from",
+      "value": "Oct 24, 2026"
+    },
+    {
+      "what": "Miami: condos for sale under their own building",
+      "value": "167"
+    },
+    {
+      "what": "Aventura: condos for sale under their own building",
+      "value": "91"
+    },
+    {
+      "what": "Miami Beach: condos for sale under their own building",
+      "value": "89"
+    },
+    {
+      "what": "Sunny Isles Beach: condos for sale under their own building",
+      "value": "82"
+    },
+    {
+      "what": "Hallandale Beach: condos for sale under their own building",
+      "value": "65"
+    },
+    {
+      "what": "Hollywood: condos for sale under their own building",
+      "value": "42"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "cover",
+      "big": "698",
+      "headline": "698 condos ask 15% or more under their own building",
+      "under": "Miami-Dade and Broward · Nov 27 · Asking prices, not a verdict",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "bars",
+      "big": null,
+      "headline": "Where the most are",
+      "under": "Condos for sale asking 15% or more under their own building",
+      "bars": [
+        {
+          "label": "Miami",
+          "value": "167"
+        },
+        {
+          "label": "Aventura",
+          "value": "91"
+        },
+        {
+          "label": "Miami Beach",
+          "value": "89"
+        },
+        {
+          "label": "Sunny Isles Beach",
+          "value": "82"
+        },
+        {
+          "label": "Hallandale Beach",
+          "value": "65"
+        },
+        {
+          "label": "Hollywood",
+          "value": "42"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "grid",
+      "big": "181",
+      "headline": "181 of the 698 also lowered the price",
+      "under": "Twice or more, or 10% or more under their first price",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 4,
+      "kind": "means",
+      "big": null,
+      "headline": "It is a place to start asking",
+      "under": "Miami-Dade and Broward · Nov 27",
+      "bars": null,
+      "lines": [
+        "Each one asks less a square foot than most like it in its own building.",
+        "A lower price is not a verdict.",
+        "The floor, the view and the shape it is in all change a price."
+      ],
+      "rows": null
+    },
+    {
+      "n": 5,
+      "kind": "do",
+      "big": null,
+      "headline": "What to do with it",
+      "under": "Miami-Dade and Broward · Nov 27",
+      "bars": null,
+      "lines": null,
+      "rows": [
+        {
+          "who": "Buyers",
+          "line": "Ask why it asks less before you offer."
+        },
+        {
+          "who": "Renters",
+          "line": "Rents under the building are counted too. Ask for the list."
+        },
+        {
+          "who": "Sellers",
+          "line": "See what the condos like yours ask in your building."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "kind": "source",
+      "big": null,
+      "headline": "Where these numbers come from",
+      "under": "Counted Nov 27 in buildings with 5 or more condos like it on the market. Asking prices, counted Nov 27, 6:00 PM. Not a verdict on any home. Based on information from the Miami MLS.",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 7,
+      "kind": "cta",
+      "big": null,
+      "headline": "Comment LIST and I’ll send you the homes.",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "698",
+    "headline": "ask 15% or more under their own building",
+    "under": "Miami-Dade and Broward · Nov 27"
+  },
+  "caption": {},
+  "small_print": "Asking prices, counted Nov 27, 6:00 PM. Not a verdict on any home. Based on information from the Miami MLS.",
+  "numbers_it_may_use": [
+    "698",
+    "15%",
+    "5",
+    "181",
+    "10%",
+    "342",
+    "12%",
+    "2,507",
+    "30",
+    "Oct 24, 2026",
+    "167",
+    "91",
+    "89",
+    "82",
+    "65",
+    "42",
+    "Nov 27",
+    "6:00 PM",
+    "7"
+  ]
+}

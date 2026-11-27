@@ -1,0 +1,123 @@
+{
+  "kind": "Alfredo's Insight",
+  "id": "insight",
+  "about": "Aventura",
+  "scope": "place",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "17",
+    "words": "months to sell the homes for sale in Aventura, at last year’s pace",
+    "when": "Now, Nov 27, 6:00 PM"
+  },
+  "facts": [
+    {
+      "what": "Homes for sale",
+      "value": "1,091"
+    },
+    {
+      "what": "Half ask",
+      "value": "$469,000 or less"
+    },
+    {
+      "what": "Lowered the price",
+      "value": "47"
+    },
+    {
+      "what": "Lowered the price, the week before",
+      "value": "66"
+    },
+    {
+      "what": "To sell what’s out there now, at the past year’s pace",
+      "value": "About 17 months"
+    },
+    {
+      "what": "Half have a monthly fee of",
+      "value": "$1,230 or less"
+    },
+    {
+      "what": "Two-bedrooms for sale",
+      "value": "585"
+    },
+    {
+      "what": "Half of the two-bedrooms ask",
+      "value": "$429,900 or less"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "cover",
+      "big": "About 17 months",
+      "headline": "Moving slowly. You have time and room to bargain.",
+      "under": "To sell what’s out there now, at last year’s pace · Aventura",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "number",
+      "big": "47",
+      "headline": "47 sellers cut their price this week",
+      "under": "Make your offer count.",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "number",
+      "big": "$1,230",
+      "headline": "Heads up: half pay a fee of $1,230 a month or less",
+      "under": "Always ask what’s included.",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 4,
+      "kind": "number",
+      "big": "$429,900",
+      "headline": "Half of the 585 two-bedrooms ask $429,900 or less",
+      "under": "Want me to find you the best of them?",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 5,
+      "kind": "cta",
+      "big": null,
+      "headline": "Thinking about Aventura? Ask Alfie.",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "17",
+    "headline": "months to sell the homes for sale in Aventura, at last year’s pace",
+    "under": "To sell what’s out there now, at last year’s pace · Aventura"
+  },
+  "caption": {},
+  "small_print": "Based on information from the Miami MLS as of Nov 27, 6:00 PM.",
+  "numbers_it_may_use": [
+    "1,091",
+    "$469,000",
+    "47",
+    "66",
+    "17",
+    "$1,230",
+    "585",
+    "$429,900",
+    "Nov 27",
+    "6:00 PM",
+    "7",
+    "Nov 6–12",
+    "Nov 13–19",
+    "Nov 20–26",
+    "Nov 20",
+    "Nov 26"
+  ]
+}

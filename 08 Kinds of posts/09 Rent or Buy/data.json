@@ -1,0 +1,164 @@
+{
+  "kind": "Rent or Buy",
+  "id": "rentbuy",
+  "about": "Aventura Beach Club",
+  "scope": "building",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "75",
+    "words": "of its 509 homes are for sale",
+    "when": "Now, Nov 27, 6:00 PM"
+  },
+  "facts": [
+    {
+      "what": "Homes for sale",
+      "value": "75"
+    },
+    {
+      "what": "Homes in the building",
+      "value": "509"
+    },
+    {
+      "what": "Half of the homes for sale ask",
+      "value": "$125,000 or less"
+    },
+    {
+      "what": "Lowered the price",
+      "value": "2"
+    },
+    {
+      "what": "Came up for sale",
+      "value": "1"
+    },
+    {
+      "what": "For sale on Nov 13",
+      "value": "74"
+    },
+    {
+      "what": "For sale on Nov 27",
+      "value": "75"
+    },
+    {
+      "what": "Studios for sale",
+      "value": "71"
+    },
+    {
+      "what": "One bedroom",
+      "value": "2"
+    },
+    {
+      "what": "Two bedrooms",
+      "value": "1"
+    },
+    {
+      "what": "Three bedrooms or more",
+      "value": "0"
+    },
+    {
+      "what": "Homes for rent",
+      "value": "32"
+    },
+    {
+      "what": "Half of the rentals ask",
+      "value": "$2,000 a month or less"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "grid",
+      "big": "75",
+      "headline": "75 of its 509 homes are for sale",
+      "under": "Aventura Beach Club · Nov 27",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "bars",
+      "big": null,
+      "headline": "What’s for sale, by bedrooms",
+      "under": "Studios 71 · 1 bed 2 · 2 beds 1 · 3 or more 0",
+      "bars": [
+        {
+          "label": "Studios",
+          "value": "71"
+        },
+        {
+          "label": "1 bed",
+          "value": "2"
+        },
+        {
+          "label": "2 beds",
+          "value": "1"
+        },
+        {
+          "label": "3 or more",
+          "value": "0"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "number",
+      "big": "$125,000",
+      "headline": "Half ask $125,000 or less",
+      "under": "Among the 75 homes for sale",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 4,
+      "kind": "number",
+      "big": "32",
+      "headline": "32 homes for rent",
+      "under": "Half ask $2,000 a month or less",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 5,
+      "kind": "cta",
+      "big": null,
+      "headline": "See every home in the building",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "75",
+    "headline": "of its 509 homes are for sale",
+    "under": "Aventura Beach Club · Nov 27"
+  },
+  "caption": {},
+  "small_print": "Based on information from the Miami MLS as of Nov 27, 6:00 PM. Homes in the building: the Miami-Dade County property roll.",
+  "numbers_it_may_use": [
+    "75",
+    "509",
+    "$125,000",
+    "2",
+    "1",
+    "74",
+    "71",
+    "1 bed",
+    "2 beds",
+    "0",
+    "3 or more",
+    "32",
+    "$2,000",
+    "Nov 27",
+    "6:00 PM",
+    "7",
+    "Nov 6–12",
+    "Nov 13–19",
+    "Nov 20–26",
+    "Nov 13"
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "tip": {
+    "id": "bizjournals.com/southflorida/news/2026/11/19/miami-beach-resiliency-safe-structures-lawsuit-ok.html",
+    "title": "Miami Beach sues over Florida Resiliency and Safe Structures Act",
+    "summary": "Miami Beach is taking the state to court to challenge a state law on building and development, a move the city made after earlier advancing a measure against another state real estate law.",
+    "url": "https://www.bizjournals.com/southflorida/news/2026/11/19/miami-beach-resiliency-safe-structures-lawsuit-ok.html",
+    "place": "Miami Beach"
+  },
+  "made": "2026-11-25T00:01:51.560Z",
+  "facts": [
+    {
+      "id": "f1",
+      "text": "The law at issue is Florida Statutes section 553.8991, called the Resiliency and Safe Structures Act.",
+      "quote": "(1) SHORT TITLE.\u2014This section may be cited as the \u201cResiliency and Safe Structures Act.\u201d",
+      "url": "https://www.leg.state.fl.us/Statutes/index.cfm/Ch0465/index.cfm?App_mode=Display_Statute&Search_String=&URL=0500-0599/0553/Sections/0553.8991.html",
+      "site": "leg.state.fl.us",
+      "kind": "original",
+      "also": [
+        "leg.state.fl.us",
+        "miamibeachdaily.com"
+      ]
+    },
+    {
+      "id": "f2",
+      "text": "The law covers buildings on property that is at least partly seaward of the coastal construction control line and that are nonconforming, found unsafe by a local building official, or ordered demolished by a local government.",
+      "quote": "this section applies to any structure or building on a property in which all or a portion of such property is seaward of the coastal construction control line and the structure or building is:",
+      "url": "https://www.leg.state.fl.us/Statutes/index.cfm/Ch0465/index.cfm?App_mode=Display_Statute&Search_String=&URL=0500-0599/0553/Sections/0553.8991.html",
+      "site": "leg.state.fl.us",
+      "kind": "original",
+      "also": [
+        "leg.state.fl.us"
+      ]
+    },
+    {
+      "id": "f3",
+      "text": "The law says some buildings are exempt, including buildings individually listed in the National Register of Historic Places and single-family homes.",
+      "quote": "(b) This section does not apply to any of the following structures or buildings:",
+      "url": "https://www.leg.state.fl.us/Statutes/index.cfm/Ch0465/index.cfm?App_mode=Display_Statute&Search_String=&URL=0500-0599/0553/Sections/0553.8991.html",
+      "site": "leg.state.fl.us",
+      "kind": "original",
+      "also": [
+        "leg.state.fl.us"
+      ]
+    },
+    {
+      "id": "f4",
+      "text": "Under the law, a city may not block or restrict demolition of a covered building for any reason other than public safety.",
+      "quote": "A local government may not prohibit, restrict, or prevent the demolition of any structure or building identified in paragraph (3)(a) for any reason other than public safety.",
+      "url": "https://www.leg.state.fl.us/Statutes/index.cfm/Ch0465/index.cfm?App_mode=Display_Statute&Search_String=&URL=0500-0599/0553/Sections/0553.8991.html",
+      "site": "leg.state.fl.us",
+      "kind": "original",
+      "also": [
+        "leg.state.fl.us"
+      ]
+    },
+    {
+      "id": "f5",
+      "text": "Under the law, a city must let replacement buildings reach the maximum height and size allowed for a similar vacant parcel in the same zoning district.",
+      "quote": "A local government shall authorize replacement structures for qualifying buildings identified in paragraph (3)(a) to be developed to the maximum height and overall building size authorized by local development regulations",
+      "url": "https://www.leg.state.fl.us/Statutes/index.cfm/Ch0465/index.cfm?App_mode=Display_Statute&Search_String=&URL=0500-0599/0553/Sections/0553.8991.html",
+      "site": "leg.state.fl.us",
+      "kind": "original",
+      "also": [
+        "leg.state.fl.us"
+      ]
+    },
+    {
+      "id": "f6",
+      "text": "The law says any local government law that conflicts with it is void.",
+      "quote": "Any local government law contrary to this section is void.",
+      "url": "https://www.leg.state.fl.us/Statutes/index.cfm/Ch0465/index.cfm?App_mode=Display_Statute&Search_String=&URL=0500-0599/0553/Sections/0553.8991.html",
+      "site": "leg.state.fl.us",
+      "kind": "original",
+      "also": [
+        "leg.state.fl.us"
+      ]
+    },
+    {
+      "id": "f7",
+      "text": "The law was approved by Florida lawmakers in 2024.",
+      "quote": "Approved by Florida lawmakers in 2024, the Resiliency and Safe Structures Act prohibits Miami Beach and other cities from imposing restrictions",
+      "url": "https://www.miamiherald.com/news/local/community/miami-dade/miami-beach/article318138559.html",
+      "site": "miamiherald.com",
+      "kind": "reported",
+      "also": [
+        "miamibeachdaily.com"
+      ]
+    },
+    {
+      "id": "f8",
+      "text": "On the Nov. 18 meeting agenda, the item was C7 AX, placed on the consent agenda.",
+      "quote": "The item, C7 AX, sat on the consent agenda.",
+      "url": "https://miamibeachdaily.com/miami-beach-votes-to-sue-florida-savoy-arlington/",
+      "site": "miamibeachdaily.com",
+      "kind": "reported",
+      "also": []
+    },
+    {
+      "id": "f9",
+      "text": "The Miami Beach City Commission voted 7-0 on Wednesday, Nov. 18, 2026, to direct the city attorney to pursue a lawsuit over the law.",
+      "quote": "Commissioners approved the resolution Wednesday, 7-0.",
+      "url": "https://miamibeachdaily.com/miami-beach-votes-to-sue-florida-savoy-arlington/",
+      "site": "miamibeachdaily.com",
+      "kind": "reported",
+      "also": [
+        "miamiherald.com"
+      ]
+    },
+    {
+      "id": "f10",
+      "text": "The commission directed City Attorney Ricardo J. Dopico to file a lawsuit on the viable legal challenges his office has found to the law.",
+      "quote": "directs City Attorney Ricardo J. Dopico to file a lawsuit on the \u201cviable legal challenges\u201d his office has found to the law",
+      "url": "https://miamibeachdaily.com/miami-beach-votes-to-sue-florida-savoy-arlington/",
+      "site": "miamibeachdaily.com",
+      "kind": "reported",
+      "also": []
+    },
+    {
+      "id": "f11",
+      "text": "The resolution lets the city attorney hire specialized outside lawyers, with a budget amendment later if necessary.",
+      "quote": "lets him hire specialized outside lawyers, with a budget amendment later \u201cif necessary\u201d",
+      "url": "https://miamibeachdaily.com/miami-beach-votes-to-sue-florida-savoy-arlington/",
+      "site": "miamibeachdaily.com",
+      "kind": "reported",
+      "also": []
+    },
+    {
+      "id": "f12",
+      "text": "The stated aim of the resolution is to save the Savoy, the Arlington and other contributing and architecturally significant buildings from demolition.",
+      "quote": "says the aim is to save the Savoy, the Arlington and other contributing and architecturally significant buildings from demolition",
+      "url": "https://miamibeachdaily.com/miami-beach-votes-to-sue-florida-savoy-arlington/",
+      "site": "miamibeachdaily.com",
+      "kind": "reported",
+      "also": []
+    },
+    {
+      "id": "f13",
+      "text": "Vice Mayor Alex Fernandez and Commissioner Tanya K. Bhatt sponsored the resolution.",
+      "quote": "Vice Mayor Alex Fernandez and Commissioner Tanya K. Bhatt sponsored it.",
+      "url": "https://miamibeachdaily.com/miami-beach-votes-to-sue-florida-savoy-arlington/",
+      "site": "miamibeachdaily.com",
+      "kind": "reported",
+      "also": []
+    },
+    {
+      "id": "f14",
+      "text": "A companion resolution, C7 AP, passed in the same vote and asks the Florida Legislature to repeal the law or change it to protect individually designated buildings and buildings in historic districts.",
+      "quote": "It urges the Florida Legislature to repeal the law, or to change it so it protects buildings that are individually designated or sit in local or national historic districts.",
+      "url": "https://miamibeachdaily.com/miami-beach-votes-to-sue-florida-savoy-arlington/",
+      "site": "miamibeachdaily.com",
+      "kind": "reported",
+      "also": []
+    },
+    {
+      "id": "f15",
+      "text": "The owner of the Savoy and the Arlington has used the law in an application for a new project that would demolish both buildings.",
+      "quote": "The owner of the Savoy and the Arlington has invoked the law in an application for a new project that would demolish both buildings",
+      "url": "https://miamibeachdaily.com/miami-beach-votes-to-sue-florida-savoy-arlington/",
+      "site": "miamibeachdaily.com",
+      "kind": "reported",
+      "also": [
+        "miamiherald.com"
+      ]
+    },
+    {
+      "id": "f16",
+      "text": "Both hotels are contributing buildings in the Ocean Beach Local Historic District.",
+      "quote": "Both hotels are contributing buildings in the Ocean Beach Local Historic District.",
+      "url": "https://miamibeachdaily.com/miami-beach-votes-to-sue-florida-savoy-arlington/",
+      "site": "miamibeachdaily.com",
+      "kind": "reported",
+      "also": [
+        "miamiherald.com"
+      ]
+    },
+    {
+      "id": "f17",
+      "text": "The Savoy was built in 1937 and the Arlington in 1941.",
+      "quote": "The Savoy, built in 1937, and the Arlington, built in 1941,",
+      "url": "https://www.miamiherald.com/news/local/community/miami-dade/miami-beach/article318138559.html",
+      "site": "miamiherald.com",
+      "kind": "reported",
+      "also": [
+        "miamibeachdaily.com"
+      ]
+    },
+    {
+      "id": "f18",
+      "text": "Commissioner Alex Fernandez said all of Miami Beach should have been exempt from the law.",
+      "quote": "all of Miami Beach should have been exempt from the act in the first place",
+      "url": "https://www.miamiherald.com/news/local/community/miami-dade/miami-beach/article318138559.html",
+      "site": "miamiherald.com",
+      "kind": "reported",
+      "also": []
+    },
+    {
+      "id": "f19",
+      "text": "Mayor Steven Meiner said that a law treating some historic districts as expendable is worth challenging.",
+      "quote": "A law that treats some of them as expendable is worth challenging.",
+      "url": "https://www.miamiherald.com/news/local/community/miami-dade/miami-beach/article318138559.html",
+      "site": "miamiherald.com",
+      "kind": "reported",
+      "also": []
+    },
+    {
+      "id": "f20",
+      "text": "The Miami Design Preservation League spoke in support of the items during public comment.",
+      "quote": "The Miami Design Preservation League spoke for the items during public comment.",
+      "url": "https://miamibeachdaily.com/miami-beach-votes-to-sue-florida-savoy-arlington/",
+      "site": "miamibeachdaily.com",
+      "kind": "reported",
+      "also": []
+    },
+    {
+      "id": "f21",
+      "text": "The city has not said when the suit will be filed, or in which court.",
+      "quote": "when the suit will be filed, or in which court",
+      "url": "https://miamibeachdaily.com/miami-beach-votes-to-sue-florida-savoy-arlington/",
+      "site": "miamibeachdaily.com",
+      "kind": "reported",
+      "also": []
+    },
+    {
+      "id": "f22",
+      "text": "The resolution sets no deadline for filing the lawsuit.",
+      "quote": "the resolution sets no deadline for filing the suit.",
+      "url": "https://miamibeachdaily.com/miami-beach-votes-to-sue-florida-savoy-arlington/",
+      "site": "miamibeachdaily.com",
+      "kind": "reported",
+      "also": []
+    },
+    {
+      "id": "f23",
+      "text": "The agenda memo listed the fiscal impact as N/A.",
+      "quote": "The agenda memo listed the fiscal impact as \u201cN/A.\u201d",
+      "url": "https://miamibeachdaily.com/miami-beach-votes-to-sue-florida-savoy-arlington/",
+      "site": "miamibeachdaily.com",
+      "kind": "reported",
+      "also": []
+    },
+    {
+      "id": "f24",
+      "text": "A news report says the lawsuit comes just weeks after the city advanced a measure to challenge another statewide real estate law.",
+      "quote": "It comes just weeks after the city advanced a measure to challenge another statewide real estate law.",
+      "url": "https://www.bizjournals.com/southflorida/news/2026/11/19/miami-beach-resiliency-safe-structures-lawsuit-ok.html",
+      "site": "bizjournals.com",
+      "kind": "reported",
+      "also": []
+    }
+  ],
+  "conflicts": [
+    {
+      "about": "Addresses of the Savoy and the Arlington hotels",
+      "says": [
+        {
+          "site": "miamiherald.com",
+          "url": "https://www.miamiherald.com/news/local/community/miami-dade/miami-beach/article318138559.html",
+          "quote": "Both historic hotels, at 425 and 455 Ocean Drive, are classified as contributing structures"
+        },
+        {
+          "site": "miamiherald.com",
+          "url": "https://www.miamiherald.com/news/local/community/miami-dade/miami-beach/article318138559.html",
+          "quote": "The Savoy Hotel is at 455 Ocean Drive in Miami Beach."
+        },
+        {
+          "site": "miamibeachdaily.com",
+          "url": "https://miamibeachdaily.com/miami-beach-votes-to-sue-florida-savoy-arlington/",
+          "quote": "the Savoy, built in 1937 at 425 Ocean Drive, and the Arlington, built in 1941 at 445 Ocean Drive."
+        }
+      ]
+    },
+    {
+      "about": "Alex Fernandez's title",
+      "says": [
+        {
+          "site": "miamiherald.com",
+          "url": "https://www.miamiherald.com/news/local/community/miami-dade/miami-beach/article318138559.html",
+          "quote": "Miami Beach Commissioner Alex Fernandez, who called for legal action"
+        },
+        {
+          "site": "miamibeachdaily.com",
+          "url": "https://miamibeachdaily.com/miami-beach-votes-to-sue-florida-savoy-arlington/",
+          "quote": "Vice Mayor Alex Fernandez and Commissioner Tanya K. Bhatt sponsored it."
+        }
+      ]
+    },
+    {
+      "about": "Date and timing of the Miami Herald article, which describes a 2024 law and a vote on a Wednesday",
+      "says": [
+        {
+          "site": "miamiherald.com",
+          "url": "https://www.miamiherald.com/news/local/community/miami-dade/miami-beach/article318138559.html",
+          "quote": "adiaz@miamiherald.com | June 28, 2007"
+        },
+        {
+          "site": "miamiherald.com",
+          "url": "https://www.miamiherald.com/news/local/community/miami-dade/miami-beach/article318138559.html",
+          "quote": "Approved by Florida lawmakers in 2024, the Resiliency and Safe Structures Act prohibits Miami Beach"
+        },
+        {
+          "site": "miamibeachdaily.com",
+          "url": "https://miamibeachdaily.com/miami-beach-votes-to-sue-florida-savoy-arlington/",
+          "quote": "Commissioners approved the resolution Wednesday, 7-0."
+        }
+      ]
+    }
+  ],
+  "unsupported": [
+    "The headline says Miami Beach sues over the act, but no page shows a lawsuit has been filed. Page 5 says the commission only directed the city attorney to file one, and the city has not said when or in which court.",
+    "The one-line summary says Miami Beach is taking the state to court, which no page shows; the pages show only a commission vote directing a suit."
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.leg.state.fl.us/Statutes/index.cfm/Ch0465/index.cfm?App_mode=Display_Statute&Search_String=&URL=0500-0599/0553/Sections/0553.8991.html",
+      "title": "Statutes & Constitution \n      :View Statutes \n    :\n  \n  Online Sunshine"
+    },
+    {
+      "url": "https://docmgmt.miamibeachfl.gov/WebLink/Browse.aspx?id=299069&dbid=0&repo=CityClerk",
+      "title": "2025"
+    },
+    {
+      "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0553/Sections/0553.8991.html",
+      "title": "Statutes & Constitution \n      :View Statutes \n    :\n  \n  Online Sunshine"
+    },
+    {
+      "url": "https://www.bizjournals.com/southflorida/news/2026/11/19/miami-beach-resiliency-safe-structures-lawsuit-ok.html",
+      "title": "Miami Beach sues over Florida Resiliency and Safe Structures Act - South Florida Business Journal"
+    },
+    {
+      "url": "https://www.miamiherald.com/news/local/community/miami-dade/miami-beach/article318138559.html",
+      "title": "Miami Beach fights demolition of historic Ocean Drive sites | Miami Herald"
+    },
+    {
+      "url": "https://miamibeachdaily.com/miami-beach-votes-to-sue-florida-savoy-arlington/",
+      "title": "Miami Beach votes to sue Florida to save the Savoy | Miami Beach Daily"
+    },
+    {
+      "url": "https://miamibeachagenda.com/agenda/november/18/2026",
+      "title": "Miami Beach City Commission Agenda - November 18th 2026 - Democracy - The Agenda App\n"
+    }
+  ]
+}

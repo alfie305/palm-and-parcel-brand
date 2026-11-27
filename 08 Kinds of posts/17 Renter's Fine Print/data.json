@@ -1,0 +1,232 @@
+{
+  "kind": "Renter’s Fine Print",
+  "id": "fineprint",
+  "about": "Miami-Dade and Broward",
+  "scope": "region",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "2,280",
+    "words": "homes for rent in Miami-Dade and Broward whose owners wrote that water is in the rent",
+    "when": "Now, Nov 27, 6:00 PM"
+  },
+  "facts": [
+    {
+      "what": "Homes for rent",
+      "value": "18,186"
+    },
+    {
+      "what": "Homes for rent whose descriptions were counted",
+      "value": "18,133"
+    },
+    {
+      "what": "Water is in the rent",
+      "value": "2,280"
+    },
+    {
+      "what": "Internet or cable TV is in the rent",
+      "value": "1,702"
+    },
+    {
+      "what": "Power is in the rent",
+      "value": "875"
+    },
+    {
+      "what": "Name the money due to move in",
+      "value": "1,829"
+    },
+    {
+      "what": "Need the building’s approval",
+      "value": "545"
+    },
+    {
+      "what": "Owners wrote about pets",
+      "value": "1,813"
+    },
+    {
+      "what": "Pets: Allowed",
+      "value": "606"
+    },
+    {
+      "what": "Pets: Allowed, with limits",
+      "value": "590"
+    },
+    {
+      "what": "Pets: Not allowed",
+      "value": "617"
+    },
+    {
+      "what": "A washer and dryer inside the home",
+      "value": "4,818"
+    },
+    {
+      "what": "Parking comes with the rent",
+      "value": "6,297"
+    },
+    {
+      "what": "Open now",
+      "value": "1,504"
+    },
+    {
+      "what": "How long the lease can be: A year",
+      "value": "712"
+    },
+    {
+      "what": "How long the lease can be: Six months or more",
+      "value": "381"
+    },
+    {
+      "what": "How long the lease can be: Short stays",
+      "value": "526"
+    },
+    {
+      "what": "How long the lease can be: By the season",
+      "value": "183"
+    },
+    {
+      "what": "How long the lease can be: Several lengths",
+      "value": "581"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "cover",
+      "big": "2,280",
+      "headline": "2,280 rentals say water is in the rent",
+      "under": "Miami-Dade and Broward homes for rent · Nov 27 · What the owner wrote, not a checked fact",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "bars",
+      "big": null,
+      "headline": "What owners say the rent covers",
+      "under": "Out of 18,133 homes for rent",
+      "bars": [
+        {
+          "label": "Water",
+          "value": "2,280"
+        },
+        {
+          "label": "Internet or cable TV",
+          "value": "1,702"
+        },
+        {
+          "label": "Power",
+          "value": "875"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "bars",
+      "big": null,
+      "headline": "Pets: every answer, with its count",
+      "under": "Owners of 1,813 rentals wrote about pets",
+      "bars": [
+        {
+          "label": "Allowed",
+          "value": "606"
+        },
+        {
+          "label": "Allowed, with limits",
+          "value": "590"
+        },
+        {
+          "label": "Not allowed",
+          "value": "617"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 4,
+      "kind": "means",
+      "big": null,
+      "headline": "The rent is not the whole cost",
+      "under": "Miami-Dade and Broward homes for rent · Nov 27",
+      "bars": null,
+      "lines": [
+        "1,829 name the money due to move in.",
+        "545 need the building’s OK before you move in.",
+        "4,818 have a washer and dryer inside."
+      ],
+      "rows": null
+    },
+    {
+      "n": 5,
+      "kind": "do",
+      "big": null,
+      "headline": "What to do with it",
+      "under": "Miami-Dade and Broward homes for rent · Nov 27",
+      "bars": null,
+      "lines": null,
+      "rows": [
+        {
+          "who": "Renters",
+          "line": "Ask what is due on day one, and get it in writing."
+        },
+        {
+          "who": "Owners",
+          "line": "Say what your rent covers. Renters look for it."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "kind": "source",
+      "big": null,
+      "headline": "Where these numbers come from",
+      "under": "Counted from 18,133 homes for rent with a description. What owners wrote in their own descriptions, counted Nov 27, 6:00 PM. Not a checked fact. Based on information from the Miami MLS.",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 7,
+      "kind": "cta",
+      "big": null,
+      "headline": "Comment RENT and I’ll check a rental’s fine print for you.",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "2,280",
+    "headline": "rentals say water is in the rent",
+    "under": "Miami-Dade and Broward homes for rent · Nov 27"
+  },
+  "caption": {},
+  "small_print": "What owners wrote in their own descriptions, counted Nov 27, 6:00 PM. Not a checked fact. Based on information from the Miami MLS.",
+  "numbers_it_may_use": [
+    "18,186",
+    "18,133",
+    "2,280",
+    "1,702",
+    "875",
+    "1,829",
+    "545",
+    "1,813",
+    "606",
+    "590",
+    "617",
+    "4,818",
+    "6,297",
+    "1,504",
+    "712",
+    "381",
+    "526",
+    "183",
+    "581",
+    "Nov 27",
+    "6:00 PM",
+    "7"
+  ]
+}

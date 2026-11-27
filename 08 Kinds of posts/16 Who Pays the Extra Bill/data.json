@@ -1,0 +1,194 @@
+{
+  "kind": "Who Pays the Extra Bill",
+  "id": "whopays",
+  "about": "Miami-Dade and Broward",
+  "scope": "region",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "1,512",
+    "words": "condos for sale in Miami-Dade and Broward whose sellers wrote about an extra bill from the building",
+    "when": "Now, Nov 27, 6:00 PM"
+  },
+  "facts": [
+    {
+      "what": "Condos for sale",
+      "value": "15,840"
+    },
+    {
+      "what": "Sellers wrote about an extra bill from the building",
+      "value": "1,512"
+    },
+    {
+      "what": "Extra bill: Seller will pay it",
+      "value": "234"
+    },
+    {
+      "what": "Extra bill: Buyer takes it over",
+      "value": "42"
+    },
+    {
+      "what": "Extra bill: Still being charged",
+      "value": "190"
+    },
+    {
+      "what": "Extra bill: Already paid off",
+      "value": "369"
+    },
+    {
+      "what": "Extra bill: None",
+      "value": "563"
+    },
+    {
+      "what": "Extra bill: Something else",
+      "value": "39"
+    },
+    {
+      "what": "Extra bill: Not clear",
+      "value": "75"
+    },
+    {
+      "what": "Condos for sale whose descriptions were counted",
+      "value": "15,788"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "cover",
+      "big": "1,512",
+      "headline": "Who pays the extra bill? 1,512 sellers wrote about it",
+      "under": "Miami-Dade and Broward condos for sale · Nov 27 · What the seller wrote, not a checked fact",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "bars",
+      "big": null,
+      "headline": "Every answer, with its count",
+      "under": "What sellers wrote about an extra bill from the building",
+      "bars": [
+        {
+          "label": "Seller will pay it",
+          "value": "234"
+        },
+        {
+          "label": "Buyer takes it over",
+          "value": "42"
+        },
+        {
+          "label": "Still being charged",
+          "value": "190"
+        },
+        {
+          "label": "Already paid off",
+          "value": "369"
+        },
+        {
+          "label": "None",
+          "value": "563"
+        },
+        {
+          "label": "Something else",
+          "value": "39"
+        },
+        {
+          "label": "Not clear",
+          "value": "75"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "grid",
+      "big": "1,512",
+      "headline": "1,512 of 15,788 condos: the seller wrote about it",
+      "under": "A seller who wrote nothing has not said “none”",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 4,
+      "kind": "means",
+      "big": null,
+      "headline": "It changes what you pay after the sale",
+      "under": "Miami-Dade and Broward condos for sale · Nov 27",
+      "bars": null,
+      "lines": [
+        "An extra bill is the building’s charge for big repairs.",
+        "Who pays it is part of the deal.",
+        "These are the sellers’ words. Get the answer in writing."
+      ],
+      "rows": null
+    },
+    {
+      "n": 5,
+      "kind": "do",
+      "big": null,
+      "headline": "What to do with it",
+      "under": "Miami-Dade and Broward condos for sale · Nov 27",
+      "bars": null,
+      "lines": null,
+      "rows": [
+        {
+          "who": "Buyers",
+          "line": "Ask who pays, and put it in the contract."
+        },
+        {
+          "who": "Sellers",
+          "line": "Say who pays in your description. Buyers look for it."
+        },
+        {
+          "who": "Owners",
+          "line": "Ask your building what bills are coming."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "kind": "source",
+      "big": null,
+      "headline": "Where these numbers come from",
+      "under": "Counted from 15,788 condos for sale with a description. What sellers wrote in their own descriptions, counted Nov 27, 6:00 PM. Not a checked fact. Based on information from the Miami MLS.",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 7,
+      "kind": "cta",
+      "big": null,
+      "headline": "Comment BILL and I’ll check a building for you.",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "1,512",
+    "headline": "sellers wrote about an extra bill",
+    "under": "Miami-Dade and Broward · every answer, with its count"
+  },
+  "caption": {},
+  "small_print": "What sellers wrote in their own descriptions, counted Nov 27, 6:00 PM. Not a checked fact. Based on information from the Miami MLS.",
+  "numbers_it_may_use": [
+    "15,840",
+    "1,512",
+    "234",
+    "42",
+    "190",
+    "369",
+    "563",
+    "39",
+    "75",
+    "15,788",
+    "Nov 27",
+    "6:00 PM",
+    "7"
+  ]
+}

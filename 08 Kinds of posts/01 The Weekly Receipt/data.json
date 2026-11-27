@@ -1,0 +1,130 @@
+{
+  "kind": "The Weekly Receipt",
+  "id": "receipt",
+  "about": "Miami-Dade and Broward",
+  "scope": "region",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "883",
+    "words": "new homes for sale this week",
+    "when": "Nov 20–27"
+  },
+  "facts": [
+    {
+      "what": "Homes for sale now",
+      "value": "28,126"
+    },
+    {
+      "what": "Came up for sale",
+      "value": "883"
+    },
+    {
+      "what": "Lowered the price",
+      "value": "840"
+    },
+    {
+      "what": "Open houses, homes for sale",
+      "value": "250"
+    },
+    {
+      "what": "For every 100 homes for sale",
+      "value": "about 3 new, 3 cuts"
+    },
+    {
+      "what": "Homes for rent now",
+      "value": "18,186"
+    },
+    {
+      "what": "Came up for rent",
+      "value": "1,102"
+    },
+    {
+      "what": "Lowered the rent",
+      "value": "775"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "cover",
+      "big": "883",
+      "headline": "883 homes came up for sale this week",
+      "under": "Miami-Dade and Broward · Nov 20–27",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "number",
+      "big": "840",
+      "headline": "840 sellers lowered the price",
+      "under": "Out of 28,126 homes for sale now",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "bars",
+      "big": null,
+      "headline": "About 3 new and 3 cuts for every 100 homes",
+      "under": "The week of Nov 20–27",
+      "bars": [
+        {
+          "label": "Came up for sale",
+          "value": "883"
+        },
+        {
+          "label": "Lowered the price",
+          "value": "840"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 4,
+      "kind": "number",
+      "big": "1,102",
+      "headline": "1,102 new homes for rent",
+      "under": "775 owners lowered the rent, out of 18,186",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 5,
+      "kind": "cta",
+      "big": null,
+      "headline": "Want the list for your street? Tap the link in our bio.",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "840",
+    "headline": "sellers lowered the price this week",
+    "under": "Out of 28,126 homes for sale · Nov 20–27"
+  },
+  "caption": {},
+  "small_print": "Based on information from the Miami MLS for the period Nov 20 through Nov 27. Checked Nov 27, 6:00 PM.",
+  "numbers_it_may_use": [
+    "28,126",
+    "883",
+    "840",
+    "250",
+    "7",
+    "3",
+    "100",
+    "18,186",
+    "1,102",
+    "775",
+    "Nov 27",
+    "6:00 PM",
+    "Nov 20–27",
+    "Nov 20"
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "kind": "Price-cut Watch",
+  "id": "cuts",
+  "about": "Davie",
+  "scope": "place",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "19",
+    "words": "Davie homes lowered the price",
+    "when": "Nov 20–26"
+  },
+  "facts": [
+    {
+      "what": "Homes for sale",
+      "value": "304"
+    },
+    {
+      "what": "Lowered the price",
+      "value": "19"
+    },
+    {
+      "what": "Lowered the price, the week before",
+      "value": "14"
+    },
+    {
+      "what": "Lowered the price, two weeks before",
+      "value": "21"
+    },
+    {
+      "what": "Half of the cuts were",
+      "value": "$10,000 or less"
+    },
+    {
+      "what": "As a share of the price",
+      "value": "2.4% or less"
+    },
+    {
+      "what": "Cuts of 5% or more",
+      "value": "5"
+    },
+    {
+      "what": "Most cuts in one building: Arrowhead No. II",
+      "value": "1"
+    },
+    {
+      "what": "Next: Countryside",
+      "value": "1"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "cover",
+      "big": "19",
+      "headline": "19 Davie homes lowered the price this week",
+      "under": "Nov 20–26",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "bars",
+      "big": null,
+      "headline": "Three weeks of price cuts",
+      "under": "Nov 6–12: 21 · Nov 13–19: 14 · Nov 20–26: 19",
+      "bars": [
+        {
+          "label": "Nov 6–12",
+          "value": "21"
+        },
+        {
+          "label": "Nov 13–19",
+          "value": "14"
+        },
+        {
+          "label": "Nov 20–26",
+          "value": "19"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "number",
+      "big": "$10,000",
+      "headline": "Half of the cuts were $10,000 or less",
+      "under": "About 2.4% of the price. 5 sellers cut 5% or more.",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 4,
+      "kind": "number",
+      "big": "1",
+      "headline": "Arrowhead No. II and Countryside had the most cuts",
+      "under": "1 each, the most in one building this week",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 5,
+      "kind": "cta",
+      "big": null,
+      "headline": "Like a building in Davie? Send it to me.",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "19",
+    "headline": "Davie homes lowered the price this week",
+    "under": "Nov 6–12: 21 · Nov 13–19: 14"
+  },
+  "caption": {},
+  "small_print": "Based on information from the Miami MLS for the period Nov 20 through Nov 26. Checked Nov 27, 6:00 PM.",
+  "numbers_it_may_use": [
+    "304",
+    "19",
+    "14",
+    "21",
+    "$10,000",
+    "2.4%",
+    "5",
+    "5%",
+    "1",
+    "Nov 27",
+    "6:00 PM",
+    "7",
+    "Nov 6–12",
+    "Nov 13–19",
+    "Nov 20–26",
+    "Nov 20",
+    "Nov 26"
+  ]
+}

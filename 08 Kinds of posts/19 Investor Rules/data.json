@@ -1,0 +1,239 @@
+{
+  "kind": "Investor Rules",
+  "id": "investor",
+  "about": "Miami-Dade and Broward",
+  "scope": "region",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "2,871",
+    "words": "condos for sale in Miami-Dade and Broward whose sellers wrote a rule about renting them out",
+    "when": "Now, Nov 27, 6:00 PM"
+  },
+  "facts": [
+    {
+      "what": "Condos for sale",
+      "value": "15,840"
+    },
+    {
+      "what": "Condos for sale whose descriptions were counted",
+      "value": "15,788"
+    },
+    {
+      "what": "Sellers wrote a rule about renting the condo out",
+      "value": "2,871"
+    },
+    {
+      "what": "Renting it out: Right away",
+      "value": "861"
+    },
+    {
+      "what": "Renting it out: After 1 year",
+      "value": "157"
+    },
+    {
+      "what": "Renting it out: After 18 months",
+      "value": "21"
+    },
+    {
+      "what": "Renting it out: After 2 years",
+      "value": "121"
+    },
+    {
+      "what": "Renting it out: Not allowed",
+      "value": "142"
+    },
+    {
+      "what": "Renting it out: Another rule",
+      "value": "970"
+    },
+    {
+      "what": "Renting it out: Not clear",
+      "value": "599"
+    },
+    {
+      "what": "Short stays: allowed",
+      "value": "1,104"
+    },
+    {
+      "what": "Short stays: only a month or more at a time",
+      "value": "295"
+    },
+    {
+      "what": "A tenant lives there now",
+      "value": "1,917"
+    },
+    {
+      "what": "Empty, or the owner lives there",
+      "value": "394"
+    },
+    {
+      "what": "The seller offers a loan",
+      "value": "186"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "cover",
+      "big": "2,871",
+      "headline": "Sellers of 2,871 condos wrote a rule about renting",
+      "under": "Miami-Dade and Broward condos for sale · Nov 27 · What the seller wrote, not a checked fact",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "bars",
+      "big": null,
+      "headline": "Renting it out: every answer",
+      "under": "Out of 15,788 condos with a description",
+      "bars": [
+        {
+          "label": "Right away",
+          "value": "861"
+        },
+        {
+          "label": "After 1 year",
+          "value": "157"
+        },
+        {
+          "label": "After 18 months",
+          "value": "21"
+        },
+        {
+          "label": "After 2 years",
+          "value": "121"
+        },
+        {
+          "label": "Not allowed",
+          "value": "142"
+        },
+        {
+          "label": "Another rule",
+          "value": "970"
+        },
+        {
+          "label": "Not clear",
+          "value": "599"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "bars",
+      "big": null,
+      "headline": "More that sellers wrote",
+      "under": "Out of the same 15,788 condos",
+      "bars": [
+        {
+          "label": "Short stays allowed",
+          "value": "1,104"
+        },
+        {
+          "label": "Only a month or more",
+          "value": "295"
+        },
+        {
+          "label": "A tenant lives there",
+          "value": "1,917"
+        },
+        {
+          "label": "Empty, or the owner’s home",
+          "value": "394"
+        },
+        {
+          "label": "Seller offers a loan",
+          "value": "186"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 4,
+      "kind": "means",
+      "big": null,
+      "headline": "A building’s rule can change the plan",
+      "under": "Miami-Dade and Broward condos for sale · Nov 27",
+      "bars": null,
+      "lines": [
+        "A wait to rent means no rent at first.",
+        "Short stays need the building’s rule and the city’s.",
+        "These are sellers’ words. Ask for the rules in writing."
+      ],
+      "rows": null
+    },
+    {
+      "n": 5,
+      "kind": "do",
+      "big": null,
+      "headline": "What to do with it",
+      "under": "Miami-Dade and Broward condos for sale · Nov 27",
+      "bars": null,
+      "lines": null,
+      "rows": [
+        {
+          "who": "Investors",
+          "line": "Get the building’s renting rules in writing first."
+        },
+        {
+          "who": "Buyers",
+          "line": "Plan to live there? A wait to rent may not matter."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "kind": "source",
+      "big": null,
+      "headline": "Where these numbers come from",
+      "under": "Counted from 15,788 condos for sale with a description. What sellers wrote in their own descriptions, counted Nov 27, 6:00 PM. Not a checked fact. Based on information from the Miami MLS.",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 7,
+      "kind": "cta",
+      "big": null,
+      "headline": "Comment INVEST and I’ll check a building’s renting rules.",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "2,871",
+    "headline": "sellers wrote a rule about renting",
+    "under": "Miami-Dade and Broward · every answer, with its count"
+  },
+  "caption": {},
+  "small_print": "What sellers wrote in their own descriptions, counted Nov 27, 6:00 PM. Not a checked fact. Based on information from the Miami MLS.",
+  "numbers_it_may_use": [
+    "15,840",
+    "15,788",
+    "2,871",
+    "861",
+    "157",
+    "21",
+    "121",
+    "142",
+    "970",
+    "599",
+    "1,104",
+    "295",
+    "1,917",
+    "394",
+    "186",
+    "Nov 27",
+    "6:00 PM",
+    "7",
+    "1",
+    "18",
+    "2"
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "kind": "The Crowded Elevator",
+  "id": "elevator",
+  "about": "Southern Star",
+  "scope": "building",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "23",
+    "words": "of every 100 homes at Southern Star are for sale",
+    "when": "Now, Nov 27, 6:00 PM"
+  },
+  "facts": [
+    {
+      "what": "Homes for sale",
+      "value": "7"
+    },
+    {
+      "what": "Homes in the building",
+      "value": "30"
+    },
+    {
+      "what": "Half of the homes for sale ask",
+      "value": "$299,000 or less"
+    },
+    {
+      "what": "Built or due",
+      "value": "1965"
+    },
+    {
+      "what": "Lowered the price",
+      "value": "1"
+    },
+    {
+      "what": "Came up for sale",
+      "value": "0"
+    },
+    {
+      "what": "For sale on Nov 13",
+      "value": "7"
+    },
+    {
+      "what": "For sale on Nov 27",
+      "value": "7"
+    },
+    {
+      "what": "Studios for sale",
+      "value": "6"
+    },
+    {
+      "what": "One bedroom",
+      "value": "1"
+    },
+    {
+      "what": "Two bedrooms",
+      "value": "0"
+    },
+    {
+      "what": "Three bedrooms or more",
+      "value": "0"
+    },
+    {
+      "what": "Homes for rent",
+      "value": "2"
+    },
+    {
+      "what": "Homes for sale, for every 100 in the building",
+      "value": "23"
+    },
+    {
+      "what": "Its place among Miami Beach’s buildings, by homes for sale against their size",
+      "value": "No. 1 of 88"
+    },
+    {
+      "what": "Half have been for sale",
+      "value": "35 days or less"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "grid",
+      "big": "23",
+      "headline": "23 of every 100 homes here are for sale",
+      "under": "Southern Star · 7 of its 30 · Nov 27",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "number",
+      "big": "No. 1",
+      "headline": "The most crowded of 88 buildings in Miami Beach",
+      "under": "For homes for sale against the building’s size",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "number",
+      "big": "35",
+      "headline": "Half have been for sale 35 days or less",
+      "under": "Among its 7 homes for sale",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 4,
+      "kind": "number",
+      "big": "1",
+      "headline": "1 of them lowered the price this week",
+      "under": "0 more came up for sale",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 5,
+      "kind": "cta",
+      "big": null,
+      "headline": "Thinking about Southern Star? Ask Alfie.",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "23",
+    "headline": "of every 100 homes here are for sale",
+    "under": "Southern Star · Nov 27"
+  },
+  "caption": {},
+  "small_print": "Based on information from the Miami MLS as of Nov 27, 6:00 PM. Homes in the building: the Miami-Dade County property roll.",
+  "numbers_it_may_use": [
+    "7",
+    "30",
+    "$299,000",
+    "1965",
+    "1",
+    "0",
+    "6",
+    "1 bed",
+    "2 beds",
+    "3 or more",
+    "2",
+    "23",
+    "100",
+    "88",
+    "No. 1",
+    "35",
+    "Nov 27",
+    "6:00 PM",
+    "Nov 6–12",
+    "Nov 13–19",
+    "Nov 20–26",
+    "Nov 13"
+  ]
+}

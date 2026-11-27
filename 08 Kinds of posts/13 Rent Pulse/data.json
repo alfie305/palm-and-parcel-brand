@@ -1,0 +1,165 @@
+{
+  "kind": "Rent Pulse",
+  "id": "rent",
+  "about": "Aventura",
+  "scope": "place",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "28",
+    "words": "new rentals in Aventura this week",
+    "when": "Nov 20–26"
+  },
+  "facts": [
+    {
+      "what": "Homes for rent",
+      "value": "487"
+    },
+    {
+      "what": "Came up for rent",
+      "value": "28"
+    },
+    {
+      "what": "Came up for rent, the week before",
+      "value": "27"
+    },
+    {
+      "what": "Came up for rent, two weeks before",
+      "value": "19"
+    },
+    {
+      "what": "Lowered the rent",
+      "value": "23"
+    },
+    {
+      "what": "Lowered the rent, the week before",
+      "value": "23"
+    },
+    {
+      "what": "Lowered the rent, two weeks before",
+      "value": "43"
+    },
+    {
+      "what": "Half ask",
+      "value": "$3,200 a month or less"
+    },
+    {
+      "what": "Two-bedrooms for rent",
+      "value": "280"
+    },
+    {
+      "what": "Half of the two-bedrooms ask",
+      "value": "$3,190 a month or less"
+    },
+    {
+      "what": "Three bedrooms or more for rent",
+      "value": "104"
+    },
+    {
+      "what": "Half of the three-bedrooms and up ask",
+      "value": "$6,500 a month or less"
+    },
+    {
+      "what": "Homes for rent on Nov 5",
+      "value": "525"
+    },
+    {
+      "what": "Half asked, on Nov 5",
+      "value": "$3,200 a month or less"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "cover",
+      "big": "28",
+      "headline": "28 new rentals came up in Aventura this week",
+      "under": "Nov 20–26",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "number",
+      "big": "23",
+      "headline": "23 owners lowered the rent",
+      "under": "Out of 487 homes for rent now",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "bars",
+      "big": null,
+      "headline": "Three weeks of new rentals",
+      "under": "Nov 6–12: 19 · Nov 13–19: 27 · Nov 20–26: 28",
+      "bars": [
+        {
+          "label": "Nov 6–12",
+          "value": "19"
+        },
+        {
+          "label": "Nov 13–19",
+          "value": "27"
+        },
+        {
+          "label": "Nov 20–26",
+          "value": "28"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 4,
+      "kind": "number",
+      "big": "$3,200",
+      "headline": "Half ask $3,200 a month or less",
+      "under": "For two-bedrooms, half ask $3,190 a month or less.",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 5,
+      "kind": "cta",
+      "big": null,
+      "headline": "See every rental on our Aventura page",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "23",
+    "headline": "owners lowered the rent this week",
+    "under": "Out of 487 homes for rent · Nov 20–26"
+  },
+  "caption": {},
+  "small_print": "Based on information from the Miami MLS for the period Nov 20 through Nov 26. Checked Nov 27, 6:00 PM.",
+  "numbers_it_may_use": [
+    "487",
+    "28",
+    "27",
+    "19",
+    "23",
+    "43",
+    "$3,200",
+    "280",
+    "$3,190",
+    "104",
+    "$6,500",
+    "525",
+    "Nov 27",
+    "6:00 PM",
+    "7",
+    "Nov 6–12",
+    "Nov 13–19",
+    "Nov 20–26",
+    "Nov 20",
+    "Nov 26",
+    "Nov 5"
+  ]
+}

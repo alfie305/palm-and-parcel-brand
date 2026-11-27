@@ -1,0 +1,100 @@
+{
+  "kind": "Open House Weekend",
+  "id": "open",
+  "about": "Aventura",
+  "scope": "place",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "3",
+    "words": "homes for sale in Aventura with an open house this weekend",
+    "when": "Nov 28–29"
+  },
+  "facts": [
+    {
+      "what": "Homes for sale with an open house this Saturday or Sunday",
+      "value": "3"
+    },
+    {
+      "what": "With an open house",
+      "value": "3"
+    },
+    {
+      "what": "Homes for sale",
+      "value": "1,091"
+    },
+    {
+      "what": "Came up for sale",
+      "value": "36"
+    },
+    {
+      "what": "Half ask",
+      "value": "$469,000 or less"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "cover",
+      "big": "3",
+      "headline": "3 open houses in Aventura this weekend",
+      "under": "Saturday and Sunday, Nov 28–29",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "number",
+      "big": "1,091",
+      "headline": "1,091 homes are for sale in Aventura",
+      "under": "36 came up for sale from Nov 20–26",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "number",
+      "big": "$469,000",
+      "headline": "Half of them ask $469,000 or less",
+      "under": "Asking prices of the 1,091 homes for sale in Aventura",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 4,
+      "kind": "cta",
+      "big": null,
+      "headline": "See the times on our Aventura page",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "3",
+    "headline": "open houses in Aventura this weekend",
+    "under": "Saturday and Sunday, Nov 28–29"
+  },
+  "caption": {},
+  "small_print": "Based on information from the Miami MLS as of Nov 27, 6:00 PM.",
+  "numbers_it_may_use": [
+    "3",
+    "7",
+    "1,091",
+    "36",
+    "$469,000",
+    "Nov 27",
+    "6:00 PM",
+    "Nov 6–12",
+    "Nov 13–19",
+    "Nov 20–26",
+    "Nov 20",
+    "Nov 26",
+    "Nov 28–29",
+    "Nov 28",
+    "Nov 29"
+  ]
+}

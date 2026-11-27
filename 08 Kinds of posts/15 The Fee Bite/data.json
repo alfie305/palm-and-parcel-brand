@@ -1,0 +1,235 @@
+{
+  "kind": "The Fee Bite",
+  "id": "fees",
+  "about": "Miami-Dade and Broward",
+  "scope": "region",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "$887",
+    "words": "a month or less: half of the 14,625 condos for sale in Miami-Dade and Broward that state a monthly fee",
+    "when": "Now, Nov 27, 6:00 PM"
+  },
+  "facts": [
+    {
+      "what": "Condos for sale",
+      "value": "15,840"
+    },
+    {
+      "what": "State a monthly fee",
+      "value": "14,625"
+    },
+    {
+      "what": "Half pay a monthly fee of",
+      "value": "$887 or less"
+    },
+    {
+      "what": "Studios: half pay",
+      "value": "$700 a month or less"
+    },
+    {
+      "what": "One-bedrooms: half pay",
+      "value": "$757 a month or less"
+    },
+    {
+      "what": "Two-bedrooms: half pay",
+      "value": "$925 a month or less"
+    },
+    {
+      "what": "Three-bedrooms and up: half pay",
+      "value": "$1,959 a month or less"
+    },
+    {
+      "what": "The fee plus a month of tax, for each $100,000 asked: half would pay",
+      "value": "$301 a month or less"
+    },
+    {
+      "what": "Condos for sale that say what the fee covers",
+      "value": "15,684"
+    },
+    {
+      "what": "The fee covers: water",
+      "value": "9,079"
+    },
+    {
+      "what": "The fee covers: cable tv",
+      "value": "5,652"
+    },
+    {
+      "what": "The fee covers: internet",
+      "value": "4,144"
+    },
+    {
+      "what": "The fee covers: insurance",
+      "value": "4,401"
+    },
+    {
+      "what": "The fee covers: electricity",
+      "value": "532"
+    },
+    {
+      "what": "The fee covers: savings for repairs",
+      "value": "2,440"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "cover",
+      "big": "$887",
+      "headline": "Half pay $887 a month or less in fees",
+      "under": "Miami-Dade and Broward condos for sale · Nov 27",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "bars",
+      "big": null,
+      "headline": "The monthly fee, by bedrooms",
+      "under": "What half pay, or less",
+      "bars": [
+        {
+          "label": "Studios",
+          "value": "$700"
+        },
+        {
+          "label": "One bed",
+          "value": "$757"
+        },
+        {
+          "label": "Two beds",
+          "value": "$925"
+        },
+        {
+          "label": "Three or more",
+          "value": "$1,959"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "bars",
+      "big": null,
+      "headline": "What sellers say the fee covers",
+      "under": "Out of 15,684 condos that say what it covers",
+      "bars": [
+        {
+          "label": "Water",
+          "value": "9,079"
+        },
+        {
+          "label": "Cable TV",
+          "value": "5,652"
+        },
+        {
+          "label": "Internet",
+          "value": "4,144"
+        },
+        {
+          "label": "Insurance",
+          "value": "4,401"
+        },
+        {
+          "label": "Electricity",
+          "value": "532"
+        },
+        {
+          "label": "Savings for repairs",
+          "value": "2,440"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 4,
+      "kind": "means",
+      "big": null,
+      "headline": "The fee is a bill for as long as you own",
+      "under": "Miami-Dade and Broward condos for sale · Nov 27",
+      "bars": null,
+      "lines": [
+        "For each $100,000 of price, half would pay $301 a month or less.",
+        "That’s the fee plus a month of our tax estimate.",
+        "It comes before any loan payment."
+      ],
+      "rows": null
+    },
+    {
+      "n": 5,
+      "kind": "do",
+      "big": null,
+      "headline": "What to do with it",
+      "under": "Miami-Dade and Broward condos for sale · Nov 27",
+      "bars": null,
+      "lines": null,
+      "rows": [
+        {
+          "who": "Buyers",
+          "line": "Add the fee to your monthly budget before you offer."
+        },
+        {
+          "who": "Owners",
+          "line": "Ask what your fee covers, and what is coming next."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "kind": "source",
+      "big": null,
+      "headline": "Where these numbers come from",
+      "under": "Counted from 14,625 condos for sale that state a monthly fee. Fees as sellers state them. The tax is our estimate for a buyer who will live there in 2027, on the asking price. It is not a bill. Based on information from the Miami MLS as of Nov 27, 6:00 PM.",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 7,
+      "kind": "cta",
+      "big": null,
+      "headline": "Comment FEES and I’ll send you a building’s fee and tax.",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "$887",
+    "headline": "a month or less in condo fees, for half",
+    "under": "Miami-Dade and Broward condos for sale · Nov 27"
+  },
+  "caption": {},
+  "small_print": "Fees as sellers state them. The tax is our estimate for a buyer who will live there in 2027, on the asking price. It is not a bill. Based on information from the Miami MLS as of Nov 27, 6:00 PM.",
+  "numbers_it_may_use": [
+    "15,840",
+    "14,625",
+    "$887",
+    "$700",
+    "697",
+    "$757",
+    "4,403",
+    "$925",
+    "7,060",
+    "$1,959",
+    "2,460",
+    "$301",
+    "$100,000",
+    "2027",
+    "14,476",
+    "15,684",
+    "9,079",
+    "5,652",
+    "4,144",
+    "4,401",
+    "532",
+    "2,440",
+    "Nov 27",
+    "6:00 PM",
+    "7"
+  ]
+}

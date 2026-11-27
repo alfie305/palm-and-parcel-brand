@@ -1,0 +1,182 @@
+{
+  "kind": "Stuck at First Price",
+  "id": "stuck",
+  "about": "Miami-Dade and Broward",
+  "scope": "region",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "3,076",
+    "words": "homes in Miami-Dade and Broward for sale 180 days or more that still ask their first price",
+    "when": "Now, Nov 27, 6:00 PM"
+  },
+  "facts": [
+    {
+      "what": "Homes for sale",
+      "value": "28,126"
+    },
+    {
+      "what": "For sale 180 days or more",
+      "value": "7,490"
+    },
+    {
+      "what": "Of those, still at their first price",
+      "value": "3,076"
+    },
+    {
+      "what": "Of those, now ask less than at first",
+      "value": "4,393"
+    },
+    {
+      "what": "All homes for sale that ask less than at first",
+      "value": "11,385"
+    },
+    {
+      "what": "Ask 10% or more less than at first",
+      "value": "2,890"
+    },
+    {
+      "what": "Sellers wrote they are open to offers",
+      "value": "1,340"
+    },
+    {
+      "what": "Of those, now ask less than at first",
+      "value": "801"
+    },
+    {
+      "what": "Sellers wrote the price is low",
+      "value": "1,289"
+    },
+    {
+      "what": "Of those, now ask less than at first",
+      "value": "677"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "cover",
+      "big": "3,076",
+      "headline": "3,076 homes still ask their first price after 180 days",
+      "under": "Miami-Dade and Broward homes for sale · Nov 27",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "bars",
+      "big": null,
+      "headline": "For sale 180 days or more",
+      "under": "7,490 homes have waited that long",
+      "bars": [
+        {
+          "label": "Still at the first price",
+          "value": "3,076"
+        },
+        {
+          "label": "Now ask less",
+          "value": "4,393"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "bars",
+      "big": null,
+      "headline": "Among all 28,126 homes for sale",
+      "under": "Today’s asking price against the first one",
+      "bars": [
+        {
+          "label": "Ask less than at first",
+          "value": "11,385"
+        },
+        {
+          "label": "Ask 10% or more less",
+          "value": "2,890"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 4,
+      "kind": "means",
+      "big": null,
+      "headline": "What sellers wrote, and what they did",
+      "under": "Miami-Dade and Broward homes for sale · Nov 27",
+      "bars": null,
+      "lines": [
+        "1,340 sellers wrote they are open to offers. 801 of them now ask less.",
+        "1,289 wrote the price is low. 677 of them now ask less.",
+        "These are sellers’ words, not checked facts."
+      ],
+      "rows": null
+    },
+    {
+      "n": 5,
+      "kind": "do",
+      "big": null,
+      "headline": "What to do with it",
+      "under": "Miami-Dade and Broward homes for sale · Nov 27",
+      "bars": null,
+      "lines": null,
+      "rows": [
+        {
+          "who": "Buyers",
+          "line": "Ask how long a home has waited before you offer."
+        },
+        {
+          "who": "Sellers",
+          "line": "After 180 days at one price, look at your price again."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "kind": "source",
+      "big": null,
+      "headline": "Where these numbers come from",
+      "under": "Counted from 28,126 homes for sale. Asking prices only. A home taken off the market and listed again within 60 days is left out of the 180-day counts. What sellers wrote is in their own descriptions and is not a checked fact. Based on information from the Miami MLS as of Nov 27, 6:00 PM.",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 7,
+      "kind": "cta",
+      "big": null,
+      "headline": "Comment PRICE and I’ll check how long a home has waited.",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "3,076",
+    "headline": "still ask their first price after 180 days",
+    "under": "Miami-Dade and Broward homes for sale · Nov 27"
+  },
+  "caption": {},
+  "small_print": "Asking prices only. A home taken off the market and listed again within 60 days is left out of the 180-day counts. What sellers wrote is in their own descriptions and is not a checked fact. Based on information from the Miami MLS as of Nov 27, 6:00 PM.",
+  "numbers_it_may_use": [
+    "28,126",
+    "7,490",
+    "180",
+    "3,076",
+    "4,393",
+    "11,385",
+    "2,890",
+    "10%",
+    "1,340",
+    "801",
+    "1,289",
+    "677",
+    "Nov 27",
+    "6:00 PM",
+    "7",
+    "60"
+  ]
+}

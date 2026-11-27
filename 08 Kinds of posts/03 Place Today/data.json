@@ -1,0 +1,148 @@
+{
+  "kind": "Place Today",
+  "id": "place",
+  "about": "Hallandale Beach",
+  "scope": "place",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "113",
+    "words": "days or less: how long half the homes for sale in Hallandale Beach have waited",
+    "when": "Now, Nov 27, 6:00 PM"
+  },
+  "facts": [
+    {
+      "what": "Homes for sale",
+      "value": "1,041"
+    },
+    {
+      "what": "Half ask",
+      "value": "$338,000 or less"
+    },
+    {
+      "what": "Half have been for sale",
+      "value": "113 days or less"
+    },
+    {
+      "what": "Came up for sale",
+      "value": "21"
+    },
+    {
+      "what": "Came up for sale, the week before",
+      "value": "50"
+    },
+    {
+      "what": "Lowered the price",
+      "value": "36"
+    },
+    {
+      "what": "Lowered the price, the week before",
+      "value": "53"
+    },
+    {
+      "what": "To sell what’s out there now, at the past year’s pace",
+      "value": "About 23 months"
+    },
+    {
+      "what": "Most for sale in one building: Beachwalk",
+      "value": "67"
+    },
+    {
+      "what": "Homes for sale on Nov 5",
+      "value": "1,000"
+    },
+    {
+      "what": "Half asked, on Nov 5",
+      "value": "$335,000 or less"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "cover",
+      "big": "113",
+      "headline": "In Hallandale Beach, half have been for sale 113 days or less",
+      "under": "1,041 homes for sale · How fast they go · Nov 27",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "number",
+      "big": "23",
+      "headline": "About 23 months to sell them all",
+      "under": "At the past year’s pace of sales",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "bars",
+      "big": null,
+      "headline": "New homes this week and last",
+      "under": "Nov 13–19: 50 · Nov 20–26: 21",
+      "bars": [
+        {
+          "label": "Nov 13–19",
+          "value": "50"
+        },
+        {
+          "label": "Nov 20–26",
+          "value": "21"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 4,
+      "kind": "number",
+      "big": "36",
+      "headline": "36 sellers lowered the price this week",
+      "under": "The week before, it was 53",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 5,
+      "kind": "cta",
+      "big": null,
+      "headline": "See them all on our Hallandale Beach page",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "113",
+    "headline": "days or less: how long half the homes for sale in Hallandale Beach have waited",
+    "under": "1,041 homes for sale · How fast they go · Nov 27"
+  },
+  "caption": {},
+  "small_print": "Based on information from the Miami MLS as of Nov 27, 6:00 PM.",
+  "numbers_it_may_use": [
+    "1,041",
+    "$338,000",
+    "113",
+    "21",
+    "50",
+    "36",
+    "53",
+    "23",
+    "67",
+    "1,000",
+    "$335,000",
+    "Nov 27",
+    "6:00 PM",
+    "7",
+    "Nov 6–12",
+    "Nov 13–19",
+    "Nov 20–26",
+    "Nov 20",
+    "Nov 26",
+    "Nov 5"
+  ]
+}

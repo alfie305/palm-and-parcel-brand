@@ -1,0 +1,177 @@
+{
+  "kind": "Condo Corner",
+  "id": "condo",
+  "about": "Aventura",
+  "scope": "place",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "$450,000",
+    "words": "or less: what half of the 1,041 condos for sale in Aventura ask",
+    "when": "Now, Nov 27, 6:00 PM"
+  },
+  "facts": [
+    {
+      "what": "Condos for sale",
+      "value": "1,041"
+    },
+    {
+      "what": "Half ask",
+      "value": "$450,000 or less"
+    },
+    {
+      "what": "Half have a monthly fee of",
+      "value": "$1,240 or less"
+    },
+    {
+      "what": "Half have been for sale",
+      "value": "122 days or less"
+    },
+    {
+      "what": "Lowered the price",
+      "value": "44"
+    },
+    {
+      "what": "Lowered the price, the week before",
+      "value": "61"
+    },
+    {
+      "what": "Condos for sale, by bedrooms",
+      "value": "Studios: 2 · One bed: 189 · Two beds: 576 · Three or more: 274"
+    },
+    {
+      "what": "Two-bedrooms for sale",
+      "value": "576"
+    },
+    {
+      "what": "Half of the two-bedrooms ask",
+      "value": "$425,000 or less"
+    },
+    {
+      "what": "Three bedrooms or more for sale",
+      "value": "274"
+    },
+    {
+      "what": "Half of the three-bedrooms and up ask",
+      "value": "$990,000 or less"
+    },
+    {
+      "what": "Condos for rent",
+      "value": "466"
+    },
+    {
+      "what": "Half of the rentals ask",
+      "value": "$3,150 a month or less"
+    },
+    {
+      "what": "Condos for sale on Nov 5",
+      "value": "1,048"
+    },
+    {
+      "what": "Half asked, on Nov 5",
+      "value": "$459,000 or less"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "cover",
+      "big": "$450,000",
+      "headline": "Half of Aventura’s 1,041 condos ask $450,000 or less",
+      "under": "What a condo costs · Aventura · Nov 27",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "number",
+      "big": "$1,240",
+      "headline": "Half have a monthly fee of $1,240 or less",
+      "under": "Always ask what the fee covers",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "number",
+      "big": "$990,000",
+      "headline": "Half of the 274 three-bedrooms and up ask $990,000 or less",
+      "under": "Asking prices, by bedrooms",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 4,
+      "kind": "bars",
+      "big": null,
+      "headline": "What’s for sale, by bedrooms",
+      "under": "Studios 2 · One bed 189 · Two beds 576 · Three or more 274",
+      "bars": [
+        {
+          "label": "Studios",
+          "value": "2"
+        },
+        {
+          "label": "One bed",
+          "value": "189"
+        },
+        {
+          "label": "Two beds",
+          "value": "576"
+        },
+        {
+          "label": "Three or more",
+          "value": "274"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 5,
+      "kind": "cta",
+      "big": null,
+      "headline": "See every condo on our Aventura page",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "1,041",
+    "headline": "condos for sale in Aventura",
+    "under": "Half ask $450,000 or less"
+  },
+  "caption": {},
+  "small_print": "Based on information from the Miami MLS as of Nov 27, 6:00 PM.",
+  "numbers_it_may_use": [
+    "1,041",
+    "$450,000",
+    "$1,240",
+    "122",
+    "44",
+    "61",
+    "2",
+    "189",
+    "576",
+    "274",
+    "$425,000",
+    "$990,000",
+    "466",
+    "$3,150",
+    "1,048",
+    "$459,000",
+    "Nov 27",
+    "6:00 PM",
+    "7",
+    "Nov 6–12",
+    "Nov 13–19",
+    "Nov 20–26",
+    "Nov 20",
+    "Nov 26",
+    "Nov 5"
+  ]
+}

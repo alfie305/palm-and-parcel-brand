@@ -1,0 +1,162 @@
+{
+  "kind": "Sell or Rent?",
+  "id": "sellrent",
+  "about": "Miami-Dade and Broward",
+  "scope": "region",
+  "counted": "2026-11-27 23:00:43.885915+00",
+  "lead": {
+    "value": "$4.85",
+    "words": "a year or less for each $100 asked, after the fee and tax: half of the 1,968 homes for sale and for rent at once in Miami-Dade and Broward that state a fee",
+    "when": "Now, Nov 27, 6:00 PM"
+  },
+  "facts": [
+    {
+      "what": "Homes for sale and for rent at once",
+      "value": "2,339"
+    },
+    {
+      "what": "Of those: condos, houses, townhomes",
+      "value": "1,821 · 359 · 159"
+    },
+    {
+      "what": "A year of asking rent, for each $100 asked: half would bring in",
+      "value": "$8.42 or less"
+    },
+    {
+      "what": "Homes of those that state a fee",
+      "value": "1,968"
+    },
+    {
+      "what": "After the fee and our tax estimate, for each $100 asked: half would earn",
+      "value": "$4.85 a year or less"
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "kind": "cover",
+      "big": "$4.85",
+      "headline": "Half would earn $4.85 a year or less for each $100",
+      "under": "2,339 homes for sale and for rent at once · Miami-Dade and Broward · Nov 27",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 2,
+      "kind": "bars",
+      "big": null,
+      "headline": "A year of rent, for each $100 asked",
+      "under": "Before: all 2,339. After: the 1,968 that state a fee.",
+      "bars": [
+        {
+          "label": "Before the fee and tax",
+          "value": "$8.42"
+        },
+        {
+          "label": "After the fee and tax",
+          "value": "$4.85"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 3,
+      "kind": "bars",
+      "big": null,
+      "headline": "The 2,339 homes on both lists",
+      "under": "For sale and for rent at the same time",
+      "bars": [
+        {
+          "label": "Condos",
+          "value": "1,821"
+        },
+        {
+          "label": "Houses",
+          "value": "359"
+        },
+        {
+          "label": "Townhomes",
+          "value": "159"
+        }
+      ],
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 4,
+      "kind": "means",
+      "big": null,
+      "headline": "One home, two asking prices",
+      "under": "Miami-Dade and Broward · Nov 27",
+      "bars": null,
+      "lines": [
+        "The owner asks a price and a rent at once.",
+        "We set a year of that rent against that price.",
+        "Then we took out the fee and our tax estimate."
+      ],
+      "rows": null
+    },
+    {
+      "n": 5,
+      "kind": "do",
+      "big": null,
+      "headline": "What to do with it",
+      "under": "Miami-Dade and Broward · Nov 27",
+      "bars": null,
+      "lines": null,
+      "rows": [
+        {
+          "who": "Owners",
+          "line": "Not sure to sell or rent? Look at both numbers first."
+        },
+        {
+          "who": "Investors",
+          "line": "Check what a home would earn before you offer."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "kind": "source",
+      "big": null,
+      "headline": "Where these numbers come from",
+      "under": "Counted from 2,339 homes for sale and for rent at once. 1,968 state a fee. Asking prices and asking rents only. The tax is our estimate for an owner who rents the home out in 2027. It is not a bill. A loan, insurance and repairs are not in it. Based on information from the Miami MLS as of Nov 27, 6:00 PM.",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    },
+    {
+      "n": 7,
+      "kind": "cta",
+      "big": null,
+      "headline": "Comment HOLD and I’ll run both numbers for your home.",
+      "under": "palmandparcel.com",
+      "bars": null,
+      "lines": null,
+      "rows": null
+    }
+  ],
+  "single_picture": {
+    "big": "$4.85",
+    "headline": "a year or less for each $100 asked, after the fee and tax",
+    "under": "2,339 homes for sale and for rent at once · Miami-Dade and Broward · Nov 27"
+  },
+  "caption": {},
+  "small_print": "Asking prices and asking rents only. The tax is our estimate for an owner who rents the home out in 2027. It is not a bill. A loan, insurance and repairs are not in it. Based on information from the Miami MLS as of Nov 27, 6:00 PM.",
+  "numbers_it_may_use": [
+    "2,339",
+    "1,821",
+    "359",
+    "159",
+    "$8.42",
+    "$100",
+    "1,968",
+    "$4.85",
+    "2027",
+    "Nov 27",
+    "6:00 PM",
+    "7"
+  ]
+}
