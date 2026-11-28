@@ -116,8 +116,10 @@ kie support before music or AI voice goes into a paid ad (platform-audio-agents 
 - **Words, numbers, charts, the logo and "The Keyes Company".** Our code adds them on top (the Media Center's cards and
   HyperFrames videos already do). AI models misdraw text and digits, and every number on our posts must trace to our
   database. Generated images carry no text.
-- **Any real home.** No MLS listing photo goes through an AI model, and no AI image is shown as a specific home,
-  building or address (NAR Code Article 12 and Standard 12-10; Florida rule 61J2-10.025; Florida Realtors on virtual
+- **Any real home.** (Changed 2026-11-27 by the owner: listing photos of a building's outside may be the AI's
+  reference for that building's hand-drawn portrait; see PROMPT-RECIPE.md version 3. The rest stands.) No MLS listing
+  photo is edited or shown through an AI model, and no AI image is shown as a specific home for sale or its
+  address; a building's portrait is our drawing of that building, made once and checked against its photos (NAR Code Article 12 and Standard 12-10; Florida rule 61J2-10.025; Florida Realtors on virtual
   staging; prompting-guides §11.1). The MIAMI MLS rulebook's photo section is behind a member login: he should read it
   before any listing photo is ever edited.
 - **Fake people presented as real** (clients, reviews, testimonials).

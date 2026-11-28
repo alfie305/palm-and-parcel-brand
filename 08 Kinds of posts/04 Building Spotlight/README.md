@@ -45,3 +45,19 @@ About the building at /buildings/miami/gale-miami-hotel-and-residences/, condos,
 ## In this folder
 
 - `data.json` and `data.md`: the numbers this kind used in its example, exactly as the post says them.
+
+## Its design in the Field Guide look (made Nov 27, 2026; waiting for Alfie's OK)
+
+**Its own thing:** The building's own portrait, drawn from its listing photos, and its homes as windows with the ones for sale lit.
+
+| Slide | What it does |
+|---|---|
+| 1 | Cover: the building's portrait, its name, the hook |
+| 2 | Its homes as windows: the lit ones are for sale |
+| 3 | What's for sale, by bedrooms |
+| 4 | What they ask: half ask, and homes for rent |
+| 5 | Where it is: its address, pinned on the true map |
+| 6 | What it means for you, signed Alfie |
+| 7 | Mango: the site, the handle, "send them this" |
+
+The finished pictures are in `pictures/field guide look - Castle Beach Club/` (7 slides, 1080 × 1350). The numbers are from the day they were made.

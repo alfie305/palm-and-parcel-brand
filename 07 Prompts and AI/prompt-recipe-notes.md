@@ -77,6 +77,36 @@ How it stays true:
 
 Spent on version 2: three covers $0.34, six Mango poses about $0.40.
 
+## Version 3: one hand, four subjects (2026-11-27, his "figure out the best designs and prompts ... the series are unique")
+
+The first four series each own one subject, all in the same ink-and-watercolor hand
+(`src/lib/media/prompts/field.v1.ts`, run by `tools/field-art.ts`; the skills `.claude/skills/pp-art-prompts/` and
+`pp-post-design/` hold the method):
+
+| Series | Subject | Recipe | Reference pictures | Cost | Seen |
+| --- | --- | --- | --- | --- | --- |
+| The Weekly Receipt | the whole coast, both counties | `coastPrompt` | our true map in ink (`map-region-ink.png`) + his Aventura cover (style only) | 11.3 cents, 72 s | the coastline, Key Biscayne, the barrier islands and the highways kept their places; wetland, boats and tiny houses added as asked |
+| Price-cut Watch | a city's street map | `coverPrompt` (guide.v1, 2026-11-24) | the city's ink map + the style | 11 cents | as before |
+| Place Today | a street scene of the place's feel | `scenePrompt` | the style only | 10.2 cents, 72 s | Coral Gables: banyans over a street, tile roofs, a coral-rock wall; the top third plain paper as asked; no words, no people |
+| Building Spotlight | the building's portrait | `buildingPrompt` | three listing photos of its outside + the style | 12.9 cents, 72 s | Castle Beach Club: the white slab, its window grid and the round glass wing match the photos; palm fronds came in the top corners (the recipe asked for them), so the cover's words sit between them |
+
+All on GPT Image 2.6 Sunburst, image to image, 4:5, 2K, quality high: $0.344 for the three new pictures, first try each.
+
+What the recipes took from OpenAI's image prompting guide (read again 2026-11-27): start with the image wanted; number
+every reference and give it one job; a style reference gives "palette, texture, or visual medium" and the new subject
+is described apart ("Change only the subject"); say what must not change (a map's layout, a building's massing and
+floors); exclusions last. Ours on top: one frozen `STYLE` block pasted whole into every prompt, each hex tied to the
+things it paints; plain paper asked for where our words go; never a percent sign.
+
+**MLS photos as reference** (his decision, 2026-11-27: "we can use mls images...im telling you not asking"): a
+building's portrait is drawn from 2 to 4 listing photos of its outside, from homes we may show; the photo keys and the
+building's look in words stay in `private/guide/building-<slug>.refs.json`, never in git. It replaces PLAYBOOK
+section 4's "No MLS listing photo goes through an AI model" for building art.
+
+Found for the next version: ask for no fronds in the top corners of a portrait (they take the title's room), and
+check a portrait's surroundings against the map (Castle Beach Club's drawing puts sand in front of the building as well
+as behind it).
+
 ## News posts: real-looking photos (2026-11-24, the plan he approved)
 
 His words: news "has to objectively look different", "more actual pictures that look like images, and they can be

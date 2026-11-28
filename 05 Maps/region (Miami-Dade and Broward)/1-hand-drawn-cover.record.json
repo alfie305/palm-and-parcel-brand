@@ -1,0 +1,18 @@
+{
+  "id": "cover-region",
+  "model": "gpt-image-2-6/sunburst-image-to-image",
+  "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2K",
+    "quality": "high"
+  },
+  "prompt": "Redraw image 1 as a hand-drawn illustrated map of the South Florida coast, in the style of image 2.\nReferences: Image 1 is the true map. Preserve its exact layout, proportions and view straight from above: the coastline, the long thin barrier islands, the bays and inlets, the big lakes and the main highways stay exactly where they are. Image 2 is the style only: its ink linework, watercolor, paper and hand-made feel. Do not copy image 2’s layout, title, banner or any of its words.\nSubject: the ocean and the bays fill the right side in soft mint with small ink wave marks and three or four tiny sailboats. The built-up strip along the coast is drawn as tiny clusters of little buildings between the highways, with small towers right along the shore and little houses and palms inland. The wide empty land on the left is wetland: soft green marsh with small tufts of grass and a few tiny wading birds. The highways are thin ink lines with a light orange wash.\nStyle: a hand-drawn page from a traveler’s field guide. Fine deep jungle-green ink linework (#064132), slightly uneven like a dip pen. Light, transparent watercolor washes that stay loose inside the lines, with a little bare paper showing. Warm cream paper (#F8F4EC) with a faint grain. Water in soft mint (#E2EFE9) with small ink wave marks. Leaves and lawns in soft natural greens. Roofs, awnings, umbrellas and small accents in burnt orange (#B0451A) and mango orange (#E4682D). Calm, detailed, friendly. No photographic shading, no gradients, no 3D render look.\nLayout: keep the blank band across the top of image 1 and the blank band across the bottom as plain cream paper with nothing in them. Keep the middle of the picture calm and light: a paper card is laid over it later.\nConstraints: No words, letters, numbers, labels, signs, banners, logos, watermarks, compass, scale bar or map pins anywhere. No people. No frame and no border: the cream paper runs to every edge. Do not add coastline, islands or highways that are not in image 1.",
+  "references": [
+    "map-region-ink.png (our true map)",
+    "style-aventura.png (his hand-drawn Aventura cover: the style only)"
+  ],
+  "taskId": "d9d63bcaca8da48d54381bdf62358ec1",
+  "usd": 0.1127500000000009,
+  "seconds": 72,
+  "made": "2026-11-27T23:36:51.011Z"
+}

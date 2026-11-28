@@ -45,3 +45,19 @@ About the place “aventura”, condos, for sale.
 ## In this folder
 
 - `data.json` and `data.md`: the numbers this kind used in its example, exactly as the post says them.
+
+## Its design in the Field Guide look (made Nov 27, 2026; waiting for Alfie's OK)
+
+**Its own thing:** A postcard street scene of the place with the day's postmark, and the months to sell as a calendar.
+
+| Slide | What it does |
+|---|---|
+| 1 | Cover: the street scene, the place, the hook, the day's postmark |
+| 2 | The hook again, alone: how many days half have waited |
+| 3 | About N months to sell them all: a tile a month |
+| 4 | New this week and last |
+| 5 | What they ask: half ask, and who lowered the price |
+| 6 | What it means for you, signed Alfie |
+| 7 | Mango: the site, the handle, "send them this" |
+
+The finished pictures are in `pictures/field guide look - Coral Gables/` (7 slides, 1080 × 1350). The numbers are from the day they were made.

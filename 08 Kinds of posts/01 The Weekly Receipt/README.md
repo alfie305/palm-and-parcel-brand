@@ -26,16 +26,17 @@
 
 - Buyers: Want the list for your street? Tap the link in our bio.
 
-## Proposed hard rules (Nov 27, not locked yet)
+## Its hard rules (as designed Nov 27; waiting for Alfie's OK)
 
-1. Always the whole market (Miami-Dade and Broward). Never one city.
-2. Every Monday, for the 7 days before.
+1. Always the whole market (Miami-Dade and Broward). Never one city, and never one county set beside the other.
+2. Every Monday, for the last whole week: the 7 days to yesterday on Miami's calendar. Never part of today.
 3. Always 7 slides, in this order: 1 the receipt (six totals: new for sale, price cuts, new for rent, rent cuts,
-   open houses, for sale now) · 2 the verdict (more cuts or more new homes) · 3 by type (condos, houses, townhomes) ·
-   4 the two counties side by side · 5 the 3 busiest cities (200 homes or more; a tie goes to the bigger city) ·
-   6 rent (new rentals, what half ask) · 7 Mango's last slide.
+   open houses coming up, for sale now) · 2 the verdict (more price cuts or more new homes, picked by a rule) ·
+   3 what came up, by kind (condos, houses, townhomes) · 4 new homes, by price (five fixed ranges) · 5 the 3 busiest
+   cities, pinned (200 homes for sale or more; a tie goes to the bigger city; never a city only partly in our data) ·
+   6 for rent, the same week (new rentals, what half ask, rent cuts) · 7 Mango's last slide.
 4. Every sentence is fixed; only the numbers change.
-5. If any number can't be counted, no post that week.
+5. If the parts don't add up to the total, no post is made.
 
 ## A real example, as the rule book printed it
 
@@ -56,3 +57,21 @@ About the place “aventura”, condos, for sale.
 ## In this folder
 
 - `data.json` and `data.md`: the numbers this kind used in its example, exactly as the post says them.
+
+## Its design in the Field Guide look (made Nov 27, 2026; waiting for Alfie's OK)
+
+**Its own thing:** A paper receipt of the week's six totals, laid on the hand-drawn coast.
+
+| Slide | What it does |
+|---|---|
+| 1 | Cover: the receipt (six totals, the first one big) |
+| 2 | The verdict: more price cuts or more new homes, picked by a rule |
+| 3 | What came up for sale: condos, houses, townhomes |
+| 4 | New homes, by price (five ranges) |
+| 5 | Where the new homes are: the 3 busiest cities, pinned |
+| 6 | For rent this week: new rentals, what half ask, rent cuts |
+| 7 | Mango: the site, the handle, "send them this" |
+
+The finished pictures are in `pictures/field guide look/` (7 slides, 1080 × 1350). The numbers are from the day they were made.
+
+**Changed from the first idea:** the "two counties side by side" slide is out. Nine Broward cities are only partly in our data, so setting Broward beside Miami-Dade would not be fair. "New homes, by price" took its place, and the busiest cities leave those nine out.

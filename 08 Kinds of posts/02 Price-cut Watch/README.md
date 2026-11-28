@@ -49,3 +49,19 @@ About the place “aventura”, condos, for sale.
 
 - `data.json` and `data.md`: the numbers this kind used in its example, exactly as the post says them.
 - `pictures/`: the example post as finished Instagram pictures.
+
+## Its design in the Field Guide look (made Nov 27, 2026; waiting for Alfie's OK)
+
+**Its own thing:** The city's hand-drawn map, a price tag for the hook, and the buildings that cut pinned on the true map.
+
+| Slide | What it does |
+|---|---|
+| 1 | Cover: the hand-drawn map, the city, the hook on a price tag |
+| 2 | The hook again, alone: the big number |
+| 3 | How much they cut: half of the cuts, the big cuts |
+| 4 | Three weeks, drawn to scale, this week lit |
+| 5 | Where they cut: the buildings with the most cuts, pinned |
+| 6 | What it means for you, signed Alfie |
+| 7 | Mango: the site, the handle, "send them this" |
+
+The finished pictures are in `pictures/field guide look - Aventura condos/` (7 slides, 1080 × 1350). The numbers are from the day they were made.

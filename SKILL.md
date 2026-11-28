@@ -22,4 +22,7 @@ Read README.md, then the folder for the job:
   2K; no % in prompts; made once, approved, reused).
 - Each kind of post: `08 Kinds of posts/<kind>/` (README.md its rules, data.md its numbers slide by slide, pictures/).
 
+- The method: `09 Skills/pp-post-design/SKILL.md` (one hand, one subject and one signature slide per series; seven
+  slides; the checks) and `09 Skills/pp-art-prompts/SKILL.md` (the recipe, the frozen style block, the traps).
+
 Never invent a number, a color or a design choice. Ask Alfie (6th to 7th grade words, short) before anything new.

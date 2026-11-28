@@ -16,6 +16,7 @@ When something changes, this folder gets updated too.
 | 06 Post rules | The rules every post follows, and the full rule book for all 22 kinds of posts |
 | 07 Prompts and AI | The frozen recipes we give the AI, the settings, the traps we found, the art tests, and your Aventura cover that set the style |
 | 08 Kinds of posts | One folder for each of the 22 kinds of posts and for news posts: its rules and the data it uses (a real example's numbers, slide by slide). Price-cut Watch and news posts also have finished pictures |
+| 09 Skills | The method, written for AI helpers: how to design a series in our look, and how to write the art prompts |
 | SKILL.md | The same rules written for an AI helper, so any Claude can follow them |
 | NOTICE.md | Who owns what: our brand, the fonts' licenses, the map credit |
 
@@ -26,6 +27,13 @@ When something changes, this folder gets updated too.
 3. **Every number comes from our data,** with its date.
 4. **A buyer's words.** Say "half ask $X or less." Never say "median" or "average," and never "deal."
 5. **The Keyes Company** sits beside Alfredo Morejon's name on every post.
+
+## Newest (Nov 27, 2026)
+
+The first four kinds of posts are designed and made in the Field Guide look, each with its own subject: the Weekly
+Receipt (a receipt on the hand-drawn coast), Price-cut Watch (a city's hand-drawn map), Place Today (a postcard scene),
+Building Spotlight (the building's portrait). Their pictures are in `08 Kinds of posts/01` to `04`. Waiting for
+Alfie's OK.
 
 ## Still to decide
 

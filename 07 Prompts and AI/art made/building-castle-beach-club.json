@@ -1,0 +1,20 @@
+{
+  "id": "building-castle-beach-club",
+  "model": "gpt-image-2-6/sunburst-image-to-image",
+  "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2K",
+    "quality": "high"
+  },
+  "prompt": "Create a hand-drawn portrait of the building shown in images 1 to 3, in the style of image 4.\nReferences: Images 1 to 3 are photos of the same real building from different sides: use them for its true shape, its number of floors, the pattern of its windows and balconies, its colors, its base and what stands around it. Ignore any watermark or text printed on the photos. Image 4 is the style only: its fine ink linework, light watercolor, warm cream paper and hand-made feel. It is a map; do not draw a map, and do not copy its layout, its title or any of its words.\nSubject: A long, tall, bright white slab of a building from the 1960s, about 18 floors, much wider than it is deep. Its long front is a strict grid of horizontal bands: rows of square windows between continuous white floor lines. A flat roof with a low white box on top. At one end, at its foot, stands a low round-cornered annex of two or three floors wrapped in bands of blue glass and white balconies, with a white porte-cochere. Setting: It stands on a wide palm-lined boulevard beside the ocean beach, with royal palms along the sidewalk, a strip of sand and sea grape, and soft mint ocean behind it.\nBuilding consistency: the same massing, the same proportions, the same number of floors and the same window pattern as in the photos. Do not redesign the building, do not add or remove floors, wings or towers.\nStyle: a hand-drawn page from a traveler’s field guide. Fine deep jungle-green ink linework (#064132), slightly uneven like a dip pen. Light, transparent watercolor washes that stay loose inside the lines, with a little bare paper showing. Warm cream paper (#F8F4EC) with a faint grain. Water in soft mint (#E2EFE9) with small ink wave marks. Leaves and lawns in soft natural greens. Roofs, awnings, umbrellas and small accents in burnt orange (#B0451A) and mango orange (#E4682D). Calm, detailed, friendly. No photographic shading, no gradients, no 3D render look.\nLayout: a tall picture, 4 wide by 5 tall. The whole building is in view, seen from the street at a three-quarter angle, in the lower three fifths of the picture, with room on both sides. The top two fifths is plain cream paper with nothing in it except a few palm fronds reaching up; a title is set there later. The ground, plants and water run to the left, right and bottom edges as a loose watercolor sketch.\nConstraints: No words, letters, numbers, labels, signs, banners, logos, watermarks, compass, scale bar or map pins anywhere. No people. No frame and no border: the cream paper runs to every edge. No other tall buildings beside it.",
+  "references": [
+    "listing photo 1 of Castle Beach Club (outside)",
+    "listing photo 2 of Castle Beach Club (outside)",
+    "listing photo 3 of Castle Beach Club (outside)",
+    "style-aventura.png (his hand-drawn Aventura cover: the style only)"
+  ],
+  "taskId": "111f43bf85512c43e281baadf13f7a05",
+  "usd": 0.12905000000000086,
+  "seconds": 72,
+  "made": "2026-11-27T23:39:25.598Z"
+}
