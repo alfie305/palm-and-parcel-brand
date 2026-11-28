@@ -95,11 +95,12 @@ back in code.
 - Kling has no 4:5 and writes made-up words; it is not used for covers.
 - kie deletes uploads after 24 hours and results after 14 days: every result is saved at once in `private/guide/`.
 - The blank band at the top comes back a little taller than asked; layouts allow for it.
-- A sign, a page or a dial in the picture gets made-up writing unless the prompt says it is blank. Nine of nine
+- A sign, a page or a dial in the picture gets made-up writing unless the prompt says it is blank. Twelve of twelve
   came back clean with "Every sign, page, envelope, dial and screen in the picture is blank: plain, with no writing
   on it" (field-c.v1.ts, 2026-11-27).
 - The day's cap is checked against the worst case (40 cents) before each picture, so the last picture it allows starts
-  at $1.60 spent: about 9 pictures on a day that began at 75 cents.
+  at $1.60 spent: about 9 pictures on a day that began at 75 cents. `--cap=N` on `tools/field-art.ts` raises it for
+  one run, on the owner's word only.
 - Palm fronds asked into the top corners take the title's room (the building recipe, v1): the cover's words stay in
   the middle two thirds.
 

@@ -140,14 +140,15 @@ fifths, large ... resting on a strip of ground"; and the constraints say every s
 | The Fee Bite | `piggybank`: a piggy bank with a coin dropping in, coin stacks, a model tower | 10.2 cents | the tower came out full size behind, not a small model; it reads well |
 | Who Pays the Extra Bill | `bill`: a paper bill on a small tray, a pen, coins, keys | 10.2 cents | a peppermint on the bill; only faint blank lines on it |
 | Renter's Fine Print | `lease`: clipped pages under a magnifying glass, a pen, keys, a pet's collar | 10.2 cents | blank ruled lines and one signature line |
-| Stuck at First Price | `vines`: a yard sign so old that vines climb its post | 10.2 cents | see the post's cover |
-| Investor Rules | `ledger` | not made yet | waits for the day's cap |
-| Sell or Rent? | `signpost` | not made yet | waits for the day's cap |
-| Below the Building | `awning` | not made yet | waits for the day's cap |
+| Stuck at First Price | `vines`: a yard sign so old that vines climb its post | 10.2 cents | a bird's nest on its arm, tall grass, closed shutters; the sign is blank |
+| Investor Rules | `ledger`: an open ledger, a key with a blank tag, a pen, a model building, a desk bell | 10.2 cents | blank ruled columns; the model has an orange awning |
+| Sell or Rent? | `signpost`: a path that splits at a signpost with two blank boards, a small house behind | 10.2 cents | the two boards point opposite ways; both blank |
+| Below the Building | `awning`: a wall of balconies, all alike but one with an orange striped awning | 10.2 cents | five floors of four; the odd one is on the third floor, left of center |
 
-$0.92 for the nine made, first try each (the day's spend $1.67 of the $2 cap; kie about $4.97 left). The cap is
-checked against the worst case (40 cents) before each picture, so it stopped the tenth. All invented and typical; no
-words, no people and no border came back on any of the nine.
+$1.22 for the twelve, first try each (the day's spend $1.98; kie about $4.66 left). The cap is checked against the
+worst case (40 cents) before each picture, so it stopped the tenth at $1.67; the last three were drawn on his word
+("yes now") with `--cap=2.4` for that one run, and the day still ended under $2. All invented and typical; no words,
+no people and no border came back on any of the twelve.
 
 ## News posts: real-looking photos (2026-11-24, the plan he approved)
 

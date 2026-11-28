@@ -1,0 +1,17 @@
+{
+  "id": "subject-awning",
+  "model": "gpt-image-2-6/sunburst-image-to-image",
+  "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2K",
+    "quality": "high"
+  },
+  "prompt": "Create a hand-drawn illustration of the face of a condominium building where one balcony stands out from all the others, in the style of image 1.\nReferences: Image 1 is the style only: its fine ink linework, light watercolor, warm cream paper, colors and hand-made feel. It is a map; do not draw a map, and do not copy its layout, its title or any of its words. Change only the subject.\nSubject: seen straight on, close: the flat white front of a condominium building, six floors of it filling the picture, each floor a row of four identical balconies with glass railings, sliding doors and a small chair; every balcony is drawn alike in soft white, pale green and mint, except one balcony a little left of center on the third floor, which has a burnt-orange striped awning, a mango-orange chair and pots of flowers; palm tops rising at the very bottom edge. An invented, typical building: not a real, named one.\nStyle: a hand-drawn page from a traveler’s field guide. Fine deep jungle-green ink linework (#064132), slightly uneven like a dip pen. Light, transparent watercolor washes that stay loose inside the lines, with a little bare paper showing. Warm cream paper (#F8F4EC) with a faint grain. Water in soft mint (#E2EFE9) with small ink wave marks. Leaves and lawns in soft natural greens. Roofs, awnings, umbrellas and small accents in burnt orange (#B0451A) and mango orange (#E4682D). Calm, detailed, friendly. No photographic shading, no gradients, no 3D render look.\nLayout: a tall picture, 4 wide by 5 tall. The building’s face fills the lower three fifths from the left edge to the right edge and down to the bottom edge. Its top edge is loose and uneven, like a watercolor sketch that fades into the paper. The top two fifths is plain cream paper with nothing in it; a title is set there later.\nConstraints: No words, letters, numbers, labels, banners, logos, watermarks or house numbers anywhere. Every sign, page, envelope, dial and screen in the picture is blank: plain, with no writing on it. No people and no hands. No frame and no border: the cream paper runs to every edge.",
+  "references": [
+    "style-aventura.png (his hand-drawn Aventura cover: the style only)"
+  ],
+  "taskId": "2243c1d184bee814640e05c585529359",
+  "usd": 0.10240000000000009,
+  "seconds": 62,
+  "made": "2026-11-28T02:07:58.330Z"
+}

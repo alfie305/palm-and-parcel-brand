@@ -51,3 +51,19 @@ About the whole market, condos, for sale.
 ## In this folder
 
 - `data.json` and `data.md`: the numbers this kind used in its example, exactly as the post says them.
+
+## Its design in the Field Guide look (made Nov 27, 2026; waiting for Alfie's OK)
+
+**Its own thing:** A wall of balconies with one unlike the rest, and the condos on the line with the one that dropped under.
+
+| Slide | What it does |
+|---|---|
+| 1 | Cover: the balconies, the hook |
+| 2 | The hook again, alone: condos asking 15% or more under their building |
+| 3 | The line, and the one under it |
+| 4 | Where the most are: the top three places, pinned |
+| 5 | Two more counts |
+| 6 | What it means for you, signed Alfie |
+| 7 | Mango: the site, the handle, "send them this" |
+
+The finished pictures are in `pictures/field guide look - Miami-Dade and Broward/` (7 slides, 1080 × 1350). The numbers are from the day they were made.

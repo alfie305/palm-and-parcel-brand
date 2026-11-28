@@ -48,3 +48,18 @@ About the whole market, condos, for sale.
 ## In this folder
 
 - `data.json` and `data.md`: the numbers this kind used in its example, exactly as the post says them.
+
+## Its design in the Field Guide look (made Nov 27, 2026; waiting for Alfie's OK)
+
+**Its own thing:** An owner's ledger, a key and a model building, and a signpost for each renting rule.
+
+| Slide | What it does |
+|---|---|
+| 1 | Cover: the ledger and key, the place, the hook |
+| 2 | The hook again, alone: sellers who wrote a rule about renting |
+| 3 | The signposts: a sign for each rule, with its count |
+| 4 | More that sellers wrote |
+| 5 | What it means for you, signed Alfie |
+| 6 | Mango: the site, the handle, "send them this" |
+
+The finished pictures are in `pictures/field guide look - Miami Beach/` (6 slides, 1080 × 1350). The numbers are from the day they were made.
