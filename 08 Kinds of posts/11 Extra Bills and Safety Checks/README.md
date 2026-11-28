@@ -45,3 +45,18 @@ About the place “aventura”, condos, for sale.
 ## In this folder
 
 - `data.json` and `data.md`: the numbers this kind used in its example, exactly as the post says them.
+
+## Its design in the Field Guide look (made Nov 27, 2026; waiting for Alfie's OK)
+
+**Its own thing:** A hard hat, a clipboard and plans at the foot of a tower, and the inspector's clipboard: every answer sellers wrote, with its count.
+
+| Slide | What it does |
+|---|---|
+| 1 | Cover: the hard hat and clipboard, the place, the hook |
+| 2 | The hook again, alone: how many sellers wrote about an extra bill |
+| 3 | The clipboard: every answer, with its count |
+| 4 | The building's safety check: every answer |
+| 5 | What it means for you, signed Alfie |
+| 6 | Mango: the site, the handle, "send them this" |
+
+The finished pictures are in `pictures/field guide look - Hallandale Beach/` (6 slides, 1080 × 1350). The numbers are from the day they were made.

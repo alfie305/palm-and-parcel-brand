@@ -44,3 +44,18 @@ About the place “aventura”, condos, for sale.
 ## In this folder
 
 - `data.json` and `data.md`: the numbers this kind used in its example, exactly as the post says them.
+
+## Its design in the Field Guide look (made Nov 27, 2026; waiting for Alfie's OK)
+
+**Its own thing:** A mailbox with the tax envelope, and the bills side by side: the seller's, yours, a second home's, each as tall as its amount.
+
+| Slide | What it does |
+|---|---|
+| 1 | Cover: the mailbox, the place, the hook |
+| 2 | The hook again, alone: what half would pay for each $100 on the seller's bill |
+| 3 | The bills, side by side and to scale |
+| 4 | How far it can go: at least double, and the seller's bill |
+| 5 | What it means for you, signed Alfie |
+| 6 | Mango: the site, the handle, "send them this" |
+
+The finished pictures are in `pictures/field guide look - Key Biscayne/` (6 slides, 1080 × 1350). The numbers are from the day they were made.

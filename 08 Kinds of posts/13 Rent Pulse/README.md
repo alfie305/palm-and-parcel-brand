@@ -44,3 +44,18 @@ About the place “aventura”, condos, for rent.
 ## In this folder
 
 - `data.json` and `data.md`: the numbers this kind used in its example, exactly as the post says them.
+
+## Its design in the Field Guide look (made Nov 27, 2026; waiting for Alfie's OK)
+
+**Its own thing:** A front door with the keys in the lock, and three weeks of new rentals as a pulse line.
+
+| Slide | What it does |
+|---|---|
+| 1 | Cover: the door, the place, the hook |
+| 2 | The hook again, alone: new rentals this week |
+| 3 | The pulse: a beat for each of three weeks |
+| 4 | The rents: who lowered, and what half ask |
+| 5 | What it means for you, signed Alfie |
+| 6 | Mango: the site, the handle, "send them this" |
+
+The finished pictures are in `pictures/field guide look - Doral/` (6 slides, 1080 × 1350). The numbers are from the day they were made.

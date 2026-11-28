@@ -1,0 +1,17 @@
+{
+  "id": "subject-hardhat",
+  "model": "gpt-image-2-6/sunburst-image-to-image",
+  "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2K",
+    "quality": "high"
+  },
+  "prompt": "Create a hand-drawn illustration of an inspector’s things at the foot of an older condominium tower, in the style of image 1.\nReferences: Image 1 is the style only: its fine ink linework, light watercolor, warm cream paper, colors and hand-made feel. It is a map; do not draw a map, and do not copy its layout, its title or any of its words. Change only the subject.\nSubject: in the foreground, large, on a low concrete planter wall: a burnt-orange hard hat, a clipboard holding one blank sheet with a pencil on top, and two rolled building plans tied with string; behind them, rising up the middle of the picture, an older white mid-century condominium tower of about twelve floors with long balconies, a light metal scaffold up one corner of it and a painter’s swing stage hanging near the top; royal palms and a hedge at its foot. An invented, typical tower: not a real, named building.\nStyle: a hand-drawn page from a traveler’s field guide. Fine deep jungle-green ink linework (#064132), slightly uneven like a dip pen. Light, transparent watercolor washes that stay loose inside the lines, with a little bare paper showing. Warm cream paper (#F8F4EC) with a faint grain. Water in soft mint (#E2EFE9) with small ink wave marks. Leaves and lawns in soft natural greens. Roofs, awnings, umbrellas and small accents in burnt orange (#B0451A) and mango orange (#E4682D). Calm, detailed, friendly. No photographic shading, no gradients, no 3D render look.\nLayout: a tall picture, 4 wide by 5 tall. The subject sits in the lower three fifths. Its top edge is loose and uneven, like a watercolor sketch that fades into the paper. The top two fifths is plain cream paper with nothing in it; a title is set there later. The picture runs to the left, right and bottom edges.\nConstraints: No words, letters, numbers, labels, banners, logos, watermarks or house numbers anywhere. Every sign, page, envelope, dial and screen in the picture is blank: plain, with no writing on it. No people and no hands. No frame and no border: the cream paper runs to every edge.",
+  "references": [
+    "style-aventura.png (his hand-drawn Aventura cover: the style only)"
+  ],
+  "taskId": "f6e58918cd35471a5398f4d0aa76e7ff",
+  "usd": 0.10235000000000014,
+  "seconds": 72,
+  "made": "2026-11-28T01:03:04.942Z"
+}

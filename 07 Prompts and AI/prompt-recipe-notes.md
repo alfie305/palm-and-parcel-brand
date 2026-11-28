@@ -122,6 +122,33 @@ picture as image 1, the subject in the lower three fifths, plain paper above):
 $0.41 for the four, first try each. All invented and typical: no real building is drawn. No words, no people, no
 border came back on any of them.
 
+### The other twelve subjects (2026-11-27, his "i want u to design them all")
+
+`src/lib/media/prompts/field-c.v1.ts` (`picturePrompt`, one `PICTURES` entry each; the same `STYLE` block and style
+picture). New in this file: the subjects name no place, so one picture serves every city (`subject-<id>.png`); a still
+life (a piggy bank, a bill, a lease, a ledger) uses the `STILL` layout, "the objects are centered in the lower three
+fifths, large ... resting on a strip of ground"; and the constraints say every sign, page, envelope, dial and screen
+"is blank: plain, with no writing on it", with "no people and no hands".
+
+| Series | Subject | Cost | Seen |
+| --- | --- | --- | --- |
+| The Real Tax | `mailbox`: a mailbox at the curb, one large envelope half out of it, a house behind | 10.2 cents | flag up, flowers at the post; the envelope is blank |
+| Extra Bills and Safety Checks | `hardhat`: a hard hat, a clipboard and rolled plans; an older tower with a scaffold behind | 10.2 cents | a swing stage near the top; the clipboard's sheet is blank |
+| The Crowded Elevator | `elevator`: a lobby elevator, doors open, packed with moving boxes | 10.2 cents | suitcases, a rolled rug, a lamp; the dial above the doors is blank |
+| Rent Pulse | `door`: an apartment's front door, ajar, the keys in the lock | 10.2 cents | a wall lamp, a potted palm, a room behind |
+| Open House Weekend | `openhouse`: a house with its front door wide open, balloons on a blank yard sign | 10.2 cents | warm light inside, a path to the door; the sign is blank |
+| The Fee Bite | `piggybank`: a piggy bank with a coin dropping in, coin stacks, a model tower | 10.2 cents | the tower came out full size behind, not a small model; it reads well |
+| Who Pays the Extra Bill | `bill`: a paper bill on a small tray, a pen, coins, keys | 10.2 cents | a peppermint on the bill; only faint blank lines on it |
+| Renter's Fine Print | `lease`: clipped pages under a magnifying glass, a pen, keys, a pet's collar | 10.2 cents | blank ruled lines and one signature line |
+| Stuck at First Price | `vines`: a yard sign so old that vines climb its post | 10.2 cents | see the post's cover |
+| Investor Rules | `ledger` | not made yet | waits for the day's cap |
+| Sell or Rent? | `signpost` | not made yet | waits for the day's cap |
+| Below the Building | `awning` | not made yet | waits for the day's cap |
+
+$0.92 for the nine made, first try each (the day's spend $1.67 of the $2 cap; kie about $4.97 left). The cap is
+checked against the worst case (40 cents) before each picture, so it stopped the tenth. All invented and typical; no
+words, no people and no border came back on any of the nine.
+
 ## News posts: real-looking photos (2026-11-24, the plan he approved)
 
 His words: news "has to objectively look different", "more actual pictures that look like images, and they can be

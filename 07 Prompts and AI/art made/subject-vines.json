@@ -1,0 +1,17 @@
+{
+  "id": "subject-vines",
+  "model": "gpt-image-2-6/sunburst-image-to-image",
+  "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2K",
+    "quality": "high"
+  },
+  "prompt": "Create a hand-drawn illustration of a yard sign that has stood in front of a house for a very long time, in the style of image 1.\nReferences: Image 1 is the style only: its fine ink linework, light watercolor, warm cream paper, colors and hand-made feel. It is a map; do not draw a map, and do not copy its layout, its title or any of its words. Change only the subject.\nSubject: seen from the sidewalk: a white wooden signpost with a blank hanging sign board, leaning a little, with green vines climbing up the post and along its arm, a small bird’s nest on top of the arm and a cobweb in its corner; tall uncut grass and a few wildflowers at its foot; behind it a single-story stucco house in soft cream with a burnt-orange barrel-tile roof, closed shutters, and a royal palm, with a few fallen palm fronds on the lawn. An invented, typical house: not a real, named home.\nStyle: a hand-drawn page from a traveler’s field guide. Fine deep jungle-green ink linework (#064132), slightly uneven like a dip pen. Light, transparent watercolor washes that stay loose inside the lines, with a little bare paper showing. Warm cream paper (#F8F4EC) with a faint grain. Water in soft mint (#E2EFE9) with small ink wave marks. Leaves and lawns in soft natural greens. Roofs, awnings, umbrellas and small accents in burnt orange (#B0451A) and mango orange (#E4682D). Calm, detailed, friendly. No photographic shading, no gradients, no 3D render look.\nLayout: a tall picture, 4 wide by 5 tall. The subject sits in the lower three fifths. Its top edge is loose and uneven, like a watercolor sketch that fades into the paper. The top two fifths is plain cream paper with nothing in it; a title is set there later. The picture runs to the left, right and bottom edges.\nConstraints: No words, letters, numbers, labels, banners, logos, watermarks or house numbers anywhere. Every sign, page, envelope, dial and screen in the picture is blank: plain, with no writing on it. No people and no hands. No frame and no border: the cream paper runs to every edge.",
+  "references": [
+    "style-aventura.png (his hand-drawn Aventura cover: the style only)"
+  ],
+  "taskId": "9061682ac29e5c158a4b769022afc8e7",
+  "usd": 0.10229999999999961,
+  "seconds": 68,
+  "made": "2026-11-28T01:11:09.782Z"
+}

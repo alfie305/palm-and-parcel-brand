@@ -23,10 +23,27 @@ Every series looks like Palm and Parcel because the system is shared. No two ser
 | House Hunt | one typical house of the place | the hunt's trail: three stops on a dotted path | `houseDeckOf` |
 | New Tower Watch | a tower going up, with its crane | the skyline: a tower for each new building, as tall as its homes for sale | `towersDeckOf` |
 | Rent or Buy | a balance scale: a house against keys | each $100 of price as a hundred squares, a year of rent filled in | `rentBuyDeckOf` |
+| The Real Tax | a mailbox with the tax envelope | the bills side by side, each as tall as its amount | `taxDeckOf` |
+| Extra Bills and Safety Checks | a hard hat, a clipboard and plans by a tower | the inspector's clipboard: every answer with its count | `safetyDeckOf` |
+| The Crowded Elevator | an elevator packed with moving boxes | its panel: 100 buttons, the homes for sale lit | `elevatorDeckOf` |
+| Rent Pulse | a front door with the keys in the lock | three weeks as a pulse line, a beat a week | `rentDeckOf` |
+| Open House Weekend | a house with its door wide open, balloons | the weekend's two calendar pages | `openDeckOf` |
+| The Fee Bite | a piggy bank and coins by a model tower | the fee by bedrooms as stacks of coins | `feesDeckOf` |
+| Who Pays the Extra Bill | a bill on a tray with a pen | the bill torn in two: the seller's half, the buyer's | `whoPaysDeckOf` |
+| Renter's Fine Print | a lease under a magnifying glass | a lease page, each count marked with a highlighter | `finePrintDeckOf` |
+| Stuck at First Price | a yard sign grown over with vines | the long wait split in two, to scale | `stuckDeckOf` |
+| Investor Rules | an owner's ledger, a key, a model building | a signpost for each renting rule | `investorDeckOf` |
+| Sell or Rent? | a signpost where a path splits | two measuring tapes: before the costs, and after | `sellRentDeckOf` |
+| Below the Building | a wall of balconies, one unlike the rest | the condos on the line, and the one that dropped under | `belowDeckOf` |
 
-Taken, so a new series needs another: a receipt, a street map, a street scene, a building's portrait, a balcony view,
-one house, a crane, a scale. Still free: a calendar page, a front door and a key, a mailbox, a tax bill, a moving box,
-an elevator, a sign in a window, a magnifying glass.
+That is 20 of the 22 (2026-11-27). Not designed: **Alfredo's Insight** (made only from his own note) and **Rates This
+Week** (waits for a dated rate from Freddie Mac; a rate is never made up).
+
+The twelve newer subjects name no place (`subject-<id>.png`): one picture serves every city. A place's own picture
+(a balcony view, a house, a street scene, a building's portrait) is made for each place.
+
+Every subject above is taken, so a new series needs another. Still free: a moving truck, a welcome mat, a set of
+blueprints on a table, a ladder and paint, a beach umbrella, a boat at a dock, a calculator, a calendar on a wall.
 
 A new series needs both: pick a subject no other series uses, and one slide only it has. If it can share neither,
 it is not ready to design.
@@ -72,11 +89,12 @@ it is not ready to design.
 3. Add its art recipe if the subject is new (see the `pp-art-prompts` skill), make the art once, look at it.
 4. Write `<series>Deck` in `src/lib/factory/field.ts` from the evidence; add new slide types to `FieldSlide` and to
    `src/components/factory/kit/looks/field/Slide.astro` only when no existing type fits
-   (cover, hook, versus, cards, tally, pins, windows, months, floors, trail, skyline, hundred, means, end).
+   (cover, hook, versus, cards, tally, pins, windows, months, floors, trail, skyline, hundred, bills, checklist, panel,
+   pulse, weekend, coins, torn, lease, wait, signs, tape, under, means, end).
 5. Add it to `FIELD_POSTS` and `fieldDeck`; add tests in `tests/field.test.ts` (its counts against the site's, its
    checks empty, its pins inside the crop).
-6. Look at it on its review page (`/design/factory/first-four/`, `/design/factory/next-four/`; a new batch gets a new
-   page, an old page is never replaced) in your own window (`tools/shotwin.sh`), then make the pictures
+6. Look at it on its review page (`/design/factory/first-four/`, `/design/factory/next-four/`,
+   `/design/factory/the-rest/`; a new batch gets a new page, an old page is never replaced) in your own window (`tools/shotwin.sh`), then make the pictures
    (`node tools/render-post.ts field <id>`) and read every JPEG. The picture is the truth, not the review page.
 7. `npm run check`, commit, show him, change it until he says OK.
 
@@ -104,9 +122,17 @@ it is not ready to design.
 - **A rolling week.** "The 7 days to the last check" read 887 new homes at 6 pm and 708 at 7 pm (the date rolled over
   in UTC). The receipt counts whole Miami days.
 - **Long top lines** wrap; keep them to 47 letters.
+- **What sellers wrote** (extra bills, renting rules, a rental's fine print): every answer with its count, in the
+  same order each time, "Not clear" too; never a share, never a winner; the series' own small print on the last slide
+  (`noticeBy`). A small print of three lines lifts Mango (`long-notice`).
+- **Lists of six** run into the foot unless they take the tightest size (`.tally.six`); a clipboard or a lease page
+  holds seven rows only under a one-line heading and a one-line sub.
+- **A style rule set earlier in the file loses** to a later one of the same weight (`.six .bar` lost to `.many .bar`):
+  give the special case one more class (`.tally.six .bar`).
+- **Two picture runs at once** hit Cloudflare's rate limit (429). One run at a time.
 
 ## Files
 
 `src/lib/factory/field.ts` (decks, `fitPins`, `fieldFaults`) · `src/components/factory/kit/looks/field/Slide.astro` ·
-`src/pages/design/factory/first-four.astro` (review) · `src/pages/design/factory/slide.astro` (`?look=field`) ·
+`src/pages/design/factory/first-four.astro`, `next-four.astro`, `the-rest.astro` (review) · `src/pages/design/factory/slide.astro` (`?look=field`) ·
 `tools/render-post.ts` · `tests/field.test.ts` · `src/lib/factory/places/frames.ts` · `src/lib/maps/post.ts`.

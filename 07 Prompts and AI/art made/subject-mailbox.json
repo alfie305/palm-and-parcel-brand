@@ -1,0 +1,17 @@
+{
+  "id": "subject-mailbox",
+  "model": "gpt-image-2-6/sunburst-image-to-image",
+  "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2K",
+    "quality": "high"
+  },
+  "prompt": "Create a hand-drawn illustration of a mailbox at the curb of a South Florida home, with one large envelope in it, in the style of image 1.\nReferences: Image 1 is the style only: its fine ink linework, light watercolor, warm cream paper, colors and hand-made feel. It is a map; do not draw a map, and do not copy its layout, its title or any of its words. Change only the subject.\nSubject: seen from the sidewalk, close: a classic rounded metal mailbox on a wooden post, its door open and its small flag up, with one large cream envelope sticking half out of it; a few small flowers and a tuft of grass at the foot of the post; behind it, a little out of focus, a single-story stucco house with a burnt-orange barrel-tile roof, a front lawn, a royal palm and a low hedge. An invented, typical home: not a real, named one.\nStyle: a hand-drawn page from a traveler’s field guide. Fine deep jungle-green ink linework (#064132), slightly uneven like a dip pen. Light, transparent watercolor washes that stay loose inside the lines, with a little bare paper showing. Warm cream paper (#F8F4EC) with a faint grain. Water in soft mint (#E2EFE9) with small ink wave marks. Leaves and lawns in soft natural greens. Roofs, awnings, umbrellas and small accents in burnt orange (#B0451A) and mango orange (#E4682D). Calm, detailed, friendly. No photographic shading, no gradients, no 3D render look.\nLayout: a tall picture, 4 wide by 5 tall. The subject sits in the lower three fifths. Its top edge is loose and uneven, like a watercolor sketch that fades into the paper. The top two fifths is plain cream paper with nothing in it; a title is set there later. The picture runs to the left, right and bottom edges.\nConstraints: No words, letters, numbers, labels, banners, logos, watermarks or house numbers anywhere. Every sign, page, envelope, dial and screen in the picture is blank: plain, with no writing on it. No people and no hands. No frame and no border: the cream paper runs to every edge.",
+  "references": [
+    "style-aventura.png (his hand-drawn Aventura cover: the style only)"
+  ],
+  "taskId": "a22742461df1ec7d1ce552f10df1401a",
+  "usd": 0.10225000000000023,
+  "seconds": 62,
+  "made": "2026-11-28T01:01:48.389Z"
+}

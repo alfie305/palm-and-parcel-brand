@@ -43,3 +43,18 @@ About the place “miami”, for sale.
 ## In this folder
 
 - `data.json` and `data.md`: the numbers this kind used in its example, exactly as the post says them.
+
+## Its design in the Field Guide look (made Nov 27, 2026; waiting for Alfie's OK)
+
+**Its own thing:** A house with its door wide open and balloons, and the weekend's two calendar pages.
+
+| Slide | What it does |
+|---|---|
+| 1 | Cover: the open house, the place, the hook |
+| 2 | The hook again, alone: open houses this weekend |
+| 3 | The weekend: Saturday's page and Sunday's |
+| 4 | For sale there now, and what half ask |
+| 5 | What it means for you, signed Alfie |
+| 6 | Mango: the site, the handle, "send them this" |
+
+The finished pictures are in `pictures/field guide look - Miami Beach/` (6 slides, 1080 × 1350). The numbers are from the day they were made.

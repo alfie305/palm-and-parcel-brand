@@ -1,0 +1,17 @@
+{
+  "id": "subject-elevator",
+  "model": "gpt-image-2-6/sunburst-image-to-image",
+  "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2K",
+    "quality": "high"
+  },
+  "prompt": "Create a hand-drawn illustration of a condominium lobby elevator with its doors open, packed full of moving boxes, in the style of image 1.\nReferences: Image 1 is the style only: its fine ink linework, light watercolor, warm cream paper, colors and hand-made feel. It is a map; do not draw a map, and do not copy its layout, its title or any of its words. Change only the subject.\nSubject: seen straight on from the lobby: one elevator with brushed-metal doors slid fully open; inside, the car is packed to the ceiling with stacked cardboard moving boxes, two suitcases, a rolled rug standing on end, a floor lamp and a potted palm squeezed in at the front, with one box tipping out over the threshold; above the doors a small blank half-round dial with a single pointer; beside the doors a plain call button; a polished stone lobby floor, a tall potted palm on the left and a simple bench on the right. An invented, typical lobby.\nStyle: a hand-drawn page from a traveler’s field guide. Fine deep jungle-green ink linework (#064132), slightly uneven like a dip pen. Light, transparent watercolor washes that stay loose inside the lines, with a little bare paper showing. Warm cream paper (#F8F4EC) with a faint grain. Water in soft mint (#E2EFE9) with small ink wave marks. Leaves and lawns in soft natural greens. Roofs, awnings, umbrellas and small accents in burnt orange (#B0451A) and mango orange (#E4682D). Calm, detailed, friendly. No photographic shading, no gradients, no 3D render look.\nLayout: a tall picture, 4 wide by 5 tall. The subject sits in the lower three fifths. Its top edge is loose and uneven, like a watercolor sketch that fades into the paper. The top two fifths is plain cream paper with nothing in it; a title is set there later. The picture runs to the left, right and bottom edges.\nConstraints: No words, letters, numbers, labels, banners, logos, watermarks or house numbers anywhere. Every sign, page, envelope, dial and screen in the picture is blank: plain, with no writing on it. No people and no hands. No frame and no border: the cream paper runs to every edge.",
+  "references": [
+    "style-aventura.png (his hand-drawn Aventura cover: the style only)"
+  ],
+  "taskId": "c524c9f945aa8e8df3b9a4b47e70fdce",
+  "usd": 0.10240000000000009,
+  "seconds": 62,
+  "made": "2026-11-28T01:04:09.974Z"
+}

@@ -48,3 +48,19 @@ About the whole market, condos, for sale.
 ## In this folder
 
 - `data.json` and `data.md`: the numbers this kind used in its example, exactly as the post says them.
+
+## Its design in the Field Guide look (made Nov 27, 2026; waiting for Alfie's OK)
+
+**Its own thing:** A piggy bank and coins by a model tower, and the monthly fee by bedrooms as stacks of coins.
+
+| Slide | What it does |
+|---|---|
+| 1 | Cover: the piggy bank, the place, the hook |
+| 2 | The hook again, alone: what half pay a month |
+| 3 | The coins: a stack for each size |
+| 4 | What the fee covers |
+| 5 | Fee and tax, together |
+| 6 | What it means for you, signed Alfie |
+| 7 | Mango: the site, the handle, "send them this" |
+
+The finished pictures are in `pictures/field guide look - Hollywood/` (7 slides, 1080 × 1350). The numbers are from the day they were made.

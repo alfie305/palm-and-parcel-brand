@@ -47,3 +47,18 @@ About the whole market, for rent.
 ## In this folder
 
 - `data.json` and `data.md`: the numbers this kind used in its example, exactly as the post says them.
+
+## Its design in the Field Guide look (made Nov 27, 2026; waiting for Alfie's OK)
+
+**Its own thing:** A lease under a magnifying glass, and a page of the lease with each count marked.
+
+| Slide | What it does |
+|---|---|
+| 1 | Cover: the lease and the magnifying glass, the place, the hook |
+| 2 | The hook again, alone: rentals that say water is in the rent |
+| 3 | The lease page: each thing owners wrote, with its count |
+| 4 | Pets: every answer |
+| 5 | What it means for you, signed Alfie |
+| 6 | Mango: the site, the handle, "send them this" |
+
+The finished pictures are in `pictures/field guide look - Miami/` (6 slides, 1080 × 1350). The numbers are from the day they were made.

@@ -49,3 +49,18 @@ About the whole market, condos, for sale.
 ## In this folder
 
 - `data.json` and `data.md`: the numbers this kind used in its example, exactly as the post says them.
+
+## Its design in the Field Guide look (made Nov 27, 2026; waiting for Alfie's OK)
+
+**Its own thing:** A bill on a tray with a pen, and the bill torn in two: the seller's half and the buyer's.
+
+| Slide | What it does |
+|---|---|
+| 1 | Cover: the bill on its tray, the question, the hook |
+| 2 | The hook again, alone: how many sellers wrote about it |
+| 3 | The torn bill: the seller pays, the buyer takes it over |
+| 4 | Where the bill stands: every other answer |
+| 5 | What it means for you, signed Alfie |
+| 6 | Mango: the site, the handle, "send them this" |
+
+The finished pictures are in `pictures/field guide look - Miami-Dade and Broward/` (6 slides, 1080 × 1350). The numbers are from the day they were made.

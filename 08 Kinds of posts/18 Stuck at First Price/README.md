@@ -49,3 +49,18 @@ About the whole market, for sale.
 ## In this folder
 
 - `data.json` and `data.md`: the numbers this kind used in its example, exactly as the post says them.
+
+## Its design in the Field Guide look (made Nov 27, 2026; waiting for Alfie's OK)
+
+**Its own thing:** A yard sign grown over with vines, and the long wait split in two: still at the first price, and now asking less.
+
+| Slide | What it does |
+|---|---|
+| 1 | Cover: the overgrown sign, the hook |
+| 2 | The hook again, alone: homes still at their first price after 180 days |
+| 3 | The long wait, split in two to scale |
+| 4 | Among all for sale: who asks less than at first |
+| 5 | What it means for you, signed Alfie |
+| 6 | Mango: the site, the handle, "send them this" |
+
+The finished pictures are in `pictures/field guide look - Miami-Dade and Broward/` (6 slides, 1080 × 1350). The numbers are from the day they were made.

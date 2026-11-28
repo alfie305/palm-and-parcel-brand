@@ -45,3 +45,18 @@ About the building at /buildings/miami/gale-miami-hotel-and-residences/, condos,
 ## In this folder
 
 - `data.json` and `data.md`: the numbers this kind used in its example, exactly as the post says them.
+
+## Its design in the Field Guide look (made Nov 27, 2026; waiting for Alfie's OK)
+
+**Its own thing:** An elevator packed with moving boxes, and its panel: 100 buttons, the homes for sale lit.
+
+| Slide | What it does |
+|---|---|
+| 1 | Cover: the elevator, the building, the hook |
+| 2 | The hook again, alone: how many of every 100 homes are for sale |
+| 3 | The panel: 100 buttons, the ones for sale lit |
+| 4 | How it stands: its place in its city, and the wait |
+| 5 | What it means for you, signed Alfie |
+| 6 | Mango: the site, the handle, "send them this" |
+
+The finished pictures are in `pictures/field guide look - Parque Towers/` (6 slides, 1080 × 1350). The numbers are from the day they were made.

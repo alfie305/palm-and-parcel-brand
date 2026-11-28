@@ -70,6 +70,7 @@ hand-drawn Aventura cover), passed last, "for its style only".
 | A place's scene | `scenePrompt` | none (style only) | an invented, typical street; never a real named place |
 | A building | `buildingPrompt` | 2 to 4 listing photos of the outside | its massing, floors, window pattern; "ignore any watermark or text printed on the photos" |
 | A series' own subject (a balcony view, one house, a crane, a scale) | `picturePrompt(id)` (`field-b.v1.ts` `PICTURES`) | none (style only) | invented and typical, never a real named building; one entry per picture: `what` and `subject` |
+| A series' own subject that names no place (a mailbox, a hard hat, an elevator, a door, an open house, a piggy bank, a bill, a lease, a vine-covered sign, a ledger, a signpost, a wall of balconies) | `picturePrompt(id)` (`field-c.v1.ts` `PICTURES`), kept as `subject-<id>.png` | none (style only) | "Every sign, page, envelope, dial and screen in the picture is blank"; no people and no hands; a still life uses the `STILL` layout (objects large, on a strip of ground) |
 
 **A building, step by step** (his decision, 2026-11-27: MLS photos may be the AI's reference):
 1. Pull the photos of its homes we may show (`${MARKET} where ${ON_MARKET} and ${A_HOME}`), make a contact sheet,
@@ -94,6 +95,11 @@ back in code.
 - Kling has no 4:5 and writes made-up words; it is not used for covers.
 - kie deletes uploads after 24 hours and results after 14 days: every result is saved at once in `private/guide/`.
 - The blank band at the top comes back a little taller than asked; layouts allow for it.
+- A sign, a page or a dial in the picture gets made-up writing unless the prompt says it is blank. Nine of nine
+  came back clean with "Every sign, page, envelope, dial and screen in the picture is blank: plain, with no writing
+  on it" (field-c.v1.ts, 2026-11-27).
+- The day's cap is checked against the worst case (40 cents) before each picture, so the last picture it allows starts
+  at $1.60 spent: about 9 pictures on a day that began at 75 cents.
 - Palm fronds asked into the top corners take the title's room (the building recipe, v1): the cover's words stay in
   the middle two thirds.
 
