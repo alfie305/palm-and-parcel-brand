@@ -46,3 +46,20 @@ the other side or what's next · where this comes from (sources) · Mango: "You 
 - `fact-sheet.json`: the Miami Beach story's facts, each with its link and exact words, the conflicts between sources,
   and what the first headline claimed that no page supported.
 - `pictures/full story - Miami Beach/`: the finished post.
+
+## Its design in the Field Guide look (made Nov 27, 2026; waiting for Alfie's OK)
+
+**Its own thing:** A real photo on the cover and over the story (never a map or a drawing), and "The sources": every source with its count of facts, the law or the city's own page marked.
+
+| Slide | What it does |
+|---|---|
+| 1 | Cover: the photo, the headline on a solid panel, the sources, the photo's credit |
+| 2 | The hook, alone: the one number or name that makes people care |
+| 3 | What happened, under a photo |
+| 4 | The law behind it, under a photo |
+| 5 | The two sides: who each is and what they want |
+| 6 | What happens next, and our own numbers for the place, marked as ours |
+| 7 | The sources: each one with its count of facts |
+| 8 | Mango: "You may not see me again", follow, "send this to someone who..." |
+
+The finished pictures are in `pictures/field guide family - Miami Beach/` (8 slides, 1080 × 1350). The numbers are from the day they were made.

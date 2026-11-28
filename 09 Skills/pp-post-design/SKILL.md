@@ -36,7 +36,9 @@ Every series looks like Palm and Parcel because the system is shared. No two ser
 | Sell or Rent? | a signpost where a path splits | two measuring tapes: before the costs, and after | `sellRentDeckOf` |
 | Below the Building | a wall of balconies, one unlike the rest | the condos on the line, and the one that dropped under | `belowDeckOf` |
 
-That is 20 of the 22 (2026-11-27). Not designed: **Alfredo's Insight** (made only from his own note) and **Rates This
+| News (not one of the 22; its own track) | a **real photo** (free license, credit printed; an AI photo only as a fallback, marked) | "The sources": every source with its count of facts, the law or the city's own page marked | `newsDeckOf` |
+
+That is 20 of the 22 (2026-11-27), and news. Not designed: **Alfredo's Insight** (made only from his own note) and **Rates This
 Week** (waits for a dated rate from Freddie Mac; a rate is never made up).
 
 The twelve newer subjects name no place (`subject-<id>.png`): one picture serves every city. A place's own picture
@@ -90,7 +92,8 @@ it is not ready to design.
 4. Write `<series>Deck` in `src/lib/factory/field.ts` from the evidence; add new slide types to `FieldSlide` and to
    `src/components/factory/kit/looks/field/Slide.astro` only when no existing type fits
    (cover, hook, versus, cards, tally, pins, windows, months, floors, trail, skyline, hundred, bills, checklist, panel,
-   pulse, weekend, coins, torn, lease, wait, signs, tape, under, means, end).
+   pulse, weekend, coins, torn, lease, wait, signs, tape, under, means, end; news: ncover, nhook, nlines, nsides,
+   nsources).
 5. Add it to `FIELD_POSTS` and `fieldDeck`; add tests in `tests/field.test.ts` (its counts against the site's, its
    checks empty, its pins inside the crop).
 6. Look at it on its review page (`/design/factory/first-four/`, `/design/factory/next-four/`,
@@ -130,6 +133,10 @@ it is not ready to design.
 - **A style rule set earlier in the file loses** to a later one of the same weight (`.six .bar` lost to `.many .bar`):
   give the special case one more class (`.tally.six .bar`).
 - **Two picture runs at once** hit Cloudflare's rate limit (429). One run at a time.
+- **News is different on purpose** (his rule, 2026-11-24: photos, never maps): `plain: true` on the deck draws no map
+  behind a slide and no map credit; the headline sits on a solid panel, never on the photo; every photo prints its
+  credit and license; the words are the story's checked draft (`newsWrite.ts`), and a draft with a fault makes no
+  post. Its review page is `/design/factory/news-field/`.
 
 ## Files
 
