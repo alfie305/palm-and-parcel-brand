@@ -44,3 +44,18 @@ About the building at /buildings/miami/aria-reserve/, condos, for sale.
 ## In this folder
 
 - `data.json` and `data.md`: the numbers this kind used in its example, exactly as the post says them.
+
+## Its design in the Field Guide look (made Nov 27, 2026; waiting for Alfie's OK)
+
+**Its own thing:** A tower going up with its crane, and the skyline: a tower for each new building, as tall as its homes for sale.
+
+| Slide | What it does |
+|---|---|
+| 1 | Cover: the tower and its crane, the place, the hook |
+| 2 | The hook again, alone: homes for sale in new towers |
+| 3 | The skyline: the five with the most for sale, and the year each was built or is due |
+| 4 | For sale and for rent in the new buildings |
+| 5 | What it means for you, signed Alfie |
+| 6 | Mango: the site, the handle, "send them this" |
+
+The finished pictures are in `pictures/field guide look - Miami/` (6 slides, 1080 × 1350). The numbers are from the day they were made.

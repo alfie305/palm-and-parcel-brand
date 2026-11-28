@@ -45,3 +45,18 @@ About the place “aventura”, condos, for sale.
 ## In this folder
 
 - `data.json` and `data.md`: the numbers this kind used in its example, exactly as the post says them.
+
+## Its design in the Field Guide look (made Nov 27, 2026; waiting for Alfie's OK)
+
+**Its own thing:** A balance scale, and each $100 of the price as a hundred squares with a year of rent filled in.
+
+| Slide | What it does |
+|---|---|
+| 1 | Cover: the scale, the place, the question |
+| 2 | The hook again, alone: a year of rent for each $100 of price |
+| 3 | Side by side: what half ask to buy, and to rent |
+| 4 | The hundred squares, and a year of that rent |
+| 5 | What it means for you, signed Alfie |
+| 6 | Mango: the site, the handle, "send them this" |
+
+The finished pictures are in `pictures/field guide look - Brickell/` (6 slides, 1080 × 1350). The numbers are from the day they were made.

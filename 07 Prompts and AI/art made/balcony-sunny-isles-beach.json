@@ -1,0 +1,17 @@
+{
+  "id": "balcony-sunny-isles-beach",
+  "model": "gpt-image-2-6/sunburst-image-to-image",
+  "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2K",
+    "quality": "high"
+  },
+  "prompt": "Create a hand-drawn illustration of the view from a high condominium balcony over the ocean, in the style of image 1.\nReferences: Image 1 is the style only: its fine ink linework, light watercolor, warm cream paper, colors and hand-made feel. It is a map; do not draw a map, and do not copy its layout, its title or any of its words. Change only the subject.\nSubject: seen from just inside the balcony, looking out and a little down: a glass railing with a slim metal rail across the foreground, two simple lounge chairs and a small round table with a coffee cup and a potted palm on a tiled floor; beyond the railing, far below, a long sandy beach and soft mint ocean with a few tiny boats, and a row of tall slim white condominium towers with long balconies curving away along the shore. An invented, typical view: not a real, named building.\nStyle: a hand-drawn page from a traveler’s field guide. Fine deep jungle-green ink linework (#064132), slightly uneven like a dip pen. Light, transparent watercolor washes that stay loose inside the lines, with a little bare paper showing. Warm cream paper (#F8F4EC) with a faint grain. Water in soft mint (#E2EFE9) with small ink wave marks. Leaves and lawns in soft natural greens. Roofs, awnings, umbrellas and small accents in burnt orange (#B0451A) and mango orange (#E4682D). Calm, detailed, friendly. No photographic shading, no gradients, no 3D render look.\nLayout: a tall picture, 4 wide by 5 tall. The subject sits in the lower three fifths. Its top edge is loose and uneven, like a watercolor sketch that fades into the paper. The top two fifths is plain cream paper with nothing in it; a title is set there later. The picture runs to the left, right and bottom edges.\nConstraints: No words, letters, numbers, labels, signs, banners, logos, watermarks or house numbers anywhere. No people. No frame and no border: the cream paper runs to every edge.",
+  "references": [
+    "style-aventura.png (his hand-drawn Aventura cover: the style only)"
+  ],
+  "taskId": "8f2136c83bb95ec374cd507875ca261b",
+  "usd": 0.10214999999999919,
+  "seconds": 62,
+  "made": "2026-11-28T00:22:48.218Z"
+}

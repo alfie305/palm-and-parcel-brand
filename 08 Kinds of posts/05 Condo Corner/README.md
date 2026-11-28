@@ -44,3 +44,18 @@ About the place “aventura”, condos, for sale.
 ## In this folder
 
 - `data.json` and `data.md`: the numbers this kind used in its example, exactly as the post says them.
+
+## Its design in the Field Guide look (made Nov 27, 2026; waiting for Alfie's OK)
+
+**Its own thing:** The view from a balcony, and the price tower: a floor for each size of condo, with what half ask on it.
+
+| Slide | What it does |
+|---|---|
+| 1 | Cover: the balcony view, the place, the hook |
+| 2 | The hook again, alone: what half ask |
+| 3 | The price tower: a floor for each size, what half ask on it |
+| 4 | The monthly costs: the fee, and what renting asks |
+| 5 | What it means for you, signed Alfie |
+| 6 | Mango: the site, the handle, "send them this" |
+
+The finished pictures are in `pictures/field guide look - Sunny Isles Beach/` (6 slides, 1080 × 1350). The numbers are from the day they were made.

@@ -44,3 +44,19 @@ About the place “miami”, houses, for sale.
 ## In this folder
 
 - `data.json` and `data.md`: the numbers this kind used in its example, exactly as the post says them.
+
+## Its design in the Field Guide look (made Nov 27, 2026; waiting for Alfie's OK)
+
+**Its own thing:** One typical house of the place, and the hunt's trail: three stops on a dotted path.
+
+| Slide | What it does |
+|---|---|
+| 1 | Cover: the house, the place, the hook |
+| 2 | The hook again, alone: how many houses are for sale |
+| 3 | The trail: how many, what half ask, how long half have waited |
+| 4 | Before you fall for one: the seller's tax bill, the bigger houses |
+| 5 | New this week and last |
+| 6 | What it means for you, signed Alfie |
+| 7 | Mango: the site, the handle, "send them this" |
+
+The finished pictures are in `pictures/field guide look - Pembroke Pines/` (7 slides, 1080 × 1350). The numbers are from the day they were made.

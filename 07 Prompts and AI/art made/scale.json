@@ -1,0 +1,17 @@
+{
+  "id": "scale",
+  "model": "gpt-image-2-6/sunburst-image-to-image",
+  "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2K",
+    "quality": "high"
+  },
+  "prompt": "Create a hand-drawn illustration of an old brass balance scale weighing a house against a ring of keys, in the style of image 1.\nReferences: Image 1 is the style only: its fine ink linework, light watercolor, warm cream paper, colors and hand-made feel. It is a map; do not draw a map, and do not copy its layout, its title or any of its words. Change only the subject.\nSubject: a hand-drawn balance scale with a slim center post on a small round base and two shallow pans hanging from thin chains, perfectly level; on the left pan sits a tiny house with a burnt-orange tile roof and a little palm; on the right pan lies a ring with three keys; the scale stands on a strip of lawn with small palms and flowers at its foot. Nothing else.\nStyle: a hand-drawn page from a traveler’s field guide. Fine deep jungle-green ink linework (#064132), slightly uneven like a dip pen. Light, transparent watercolor washes that stay loose inside the lines, with a little bare paper showing. Warm cream paper (#F8F4EC) with a faint grain. Water in soft mint (#E2EFE9) with small ink wave marks. Leaves and lawns in soft natural greens. Roofs, awnings, umbrellas and small accents in burnt orange (#B0451A) and mango orange (#E4682D). Calm, detailed, friendly. No photographic shading, no gradients, no 3D render look.\nLayout: a tall picture, 4 wide by 5 tall. The scale is centered in the lower three fifths, with room on both sides. The top two fifths is plain cream paper with nothing in it; a title is set there later. The lawn runs to the left, right and bottom edges as a loose watercolor sketch.\nConstraints: No words, letters, numbers, labels, signs, banners, logos, watermarks or house numbers anywhere. No people. No frame and no border: the cream paper runs to every edge.",
+  "references": [
+    "style-aventura.png (his hand-drawn Aventura cover: the style only)"
+  ],
+  "taskId": "e6702a60479a297ee831bff29c51fd19",
+  "usd": 0.10199999999999931,
+  "seconds": 62,
+  "made": "2026-11-28T00:26:03.629Z"
+}

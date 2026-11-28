@@ -19,13 +19,21 @@ Every series looks like Palm and Parcel because the system is shared. No two ser
 | Price-cut Watch | one city's hand-drawn street map | a price tag for the hook; buildings pinned on the true map | `cutsDeck` |
 | Place Today | a postcard street scene of the place's feel | the day's postmark; months to sell as calendar tiles | `placeDeck` |
 | Building Spotlight | the building's portrait, from its listing photos | its homes as windows, the ones for sale lit | `buildingDeck` |
+| Condo Corner | the view from a condo's balcony | the price tower: a floor for each size, what half ask on it | `condoDeckOf` |
+| House Hunt | one typical house of the place | the hunt's trail: three stops on a dotted path | `houseDeckOf` |
+| New Tower Watch | a tower going up, with its crane | the skyline: a tower for each new building, as tall as its homes for sale | `towersDeckOf` |
+| Rent or Buy | a balance scale: a house against keys | each $100 of price as a hundred squares, a year of rent filled in | `rentBuyDeckOf` |
+
+Taken, so a new series needs another: a receipt, a street map, a street scene, a building's portrait, a balcony view,
+one house, a crane, a scale. Still free: a calendar page, a front door and a key, a mailbox, a tax bill, a moving box,
+an elevator, a sign in a window, a magnifying glass.
 
 A new series needs both: pick a subject no other series uses, and one slide only it has. If it can share neither,
 it is not ready to design.
 
 ## The shared system (never changes per series)
 
-- **Slides:** 1080 × 1350 (4:5). Seven is the target (4 to 8 allowed). Cream paper and Jungle night take turns; the
+- **Slides:** 1080 × 1350 (4:5). Six or seven is the target (4 to 8 allowed): a slide earns its place or is left out. Cream paper and Jungle night take turns; the
   cover, a pinned map and the last slide are always paper (`turn()` in `src/lib/factory/field.ts`).
 - **Order:** 1 cover (stops the thumb) · 2 the hook again, alone (Instagram shows slide 2 to people who did not
   swipe) · 3 to 5 one idea each · 6 "What it means for you", signed Alfie · 7 Mango, the site, the handle, a line to
@@ -64,10 +72,11 @@ it is not ready to design.
 3. Add its art recipe if the subject is new (see the `pp-art-prompts` skill), make the art once, look at it.
 4. Write `<series>Deck` in `src/lib/factory/field.ts` from the evidence; add new slide types to `FieldSlide` and to
    `src/components/factory/kit/looks/field/Slide.astro` only when no existing type fits
-   (cover, hook, versus, cards, tally, pins, windows, months, means, end).
+   (cover, hook, versus, cards, tally, pins, windows, months, floors, trail, skyline, hundred, means, end).
 5. Add it to `FIELD_POSTS` and `fieldDeck`; add tests in `tests/field.test.ts` (its counts against the site's, its
    checks empty, its pins inside the crop).
-6. Look at it on `/design/factory/first-four/` in your own window (`tools/shotwin.sh`), then make the pictures
+6. Look at it on its review page (`/design/factory/first-four/`, `/design/factory/next-four/`; a new batch gets a new
+   page, an old page is never replaced) in your own window (`tools/shotwin.sh`), then make the pictures
    (`node tools/render-post.ts field <id>`) and read every JPEG. The picture is the truth, not the review page.
 7. `npm run check`, commit, show him, change it until he says OK.
 
@@ -85,8 +94,10 @@ it is not ready to design.
   `box-sizing: border-box` itself. Always judge the JPEG.
 - **Squeezed maps.** A map inset in a flex column shrinks and its pins drift. It is `flex: none` and sized from the
   room the slide has left; `fitPins` gives the crop.
-- **Class names.** A modifier class that matches another block (`receipt`) takes that block's styles. Prefix them
-  (`a-receipt`).
+- **Class names.** A modifier class that matches another block (`receipt`, `top`) takes that block's styles: the
+  skyline's first tower was classed `top` and flew to the top of the slide. Prefix them (`a-receipt`, `tb-lead`).
+- **Half-empty slides.** A tally of two rows is drawn bigger (`.two`), and the hundred squares are ten by ten with
+  the hand note beside them. If a slide's lower third is bare, make its one drawing bigger; never add filler words.
 - **One value, two casts.** `choicesWhere` writes `$2::date` and `$2::timestamptz`. Asked in one query, Postgres
   types the value by the first cast it meets, and a count comes out a day off. Pass a moment as text and cast it each
   time (`receiptOf` does for the site's open-house rule).

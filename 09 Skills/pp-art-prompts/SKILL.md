@@ -69,6 +69,7 @@ hand-drawn Aventura cover), passed last, "for its style only".
 | The coast | `coastPrompt` (`field.v1.ts`) | our true map of both counties in ink | the coastline, islands, bays, highways |
 | A place's scene | `scenePrompt` | none (style only) | an invented, typical street; never a real named place |
 | A building | `buildingPrompt` | 2 to 4 listing photos of the outside | its massing, floors, window pattern; "ignore any watermark or text printed on the photos" |
+| A series' own subject (a balcony view, one house, a crane, a scale) | `picturePrompt(id)` (`field-b.v1.ts` `PICTURES`) | none (style only) | invented and typical, never a real named building; one entry per picture: `what` and `subject` |
 
 **A building, step by step** (his decision, 2026-11-27: MLS photos may be the AI's reference):
 1. Pull the photos of its homes we may show (`${MARKET} where ${ON_MARKET} and ${A_HOME}`), make a contact sheet,
@@ -107,6 +108,7 @@ them (lay it over the ink map). For a building: it matches its photos. Then his 
 ```
 node tools/field-art.ts maps [building path ...]        # true maps, free
 set -a; . ./.env; set +a
-node tools/field-art.ts coast | scene <slug> | building <slug>   # about 11 cents each; add --again=2 for another try
+node tools/field-art.ts place <slug> [...]              # a city's or neighborhood's true maps, framed by its outline, free
+node tools/field-art.ts coast | scene <slug> | building <slug> | picture <id>   # about 10 to 13 cents each; --again=2 for another try
 node tools/guide.ts covers <slug> | mango <pose>        # a city's hand-drawn map, Mango's poses
 ```

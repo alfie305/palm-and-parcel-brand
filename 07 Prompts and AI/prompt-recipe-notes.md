@@ -107,6 +107,21 @@ Found for the next version: ask for no fronds in the top corners of a portrait (
 check a portrait's surroundings against the map (Castle Beach Club's drawing puts sand in front of the building as well
 as behind it).
 
+### The next four subjects (2026-11-27, his "do the next series!")
+
+`src/lib/media/prompts/field-b.v1.ts` (`picturePrompt`, one `PICTURES` entry each; the same `STYLE` block, the style
+picture as image 1, the subject in the lower three fifths, plain paper above):
+
+| Series | Subject | Cost | Seen |
+| --- | --- | --- | --- |
+| Condo Corner | `balcony-sunny-isles-beach`: the view from a balcony over a beach of towers | 10.2 cents | chairs, a coffee, the shore curving away; plain paper above |
+| House Hunt | `house-pembroke-pines`: one typical stucco house with a tile roof, from the street | 10.2 cents | garage, mailbox, royal palm, a lake behind; no house number |
+| New Tower Watch | `crane-miami`: a tower going up beside a bay, its crane over the top | 10.2 cents | bare top floors with netting, two finished towers, a sailboat |
+| Rent or Buy | `scale`: a brass balance scale, a house on one pan and keys on the other | 10.2 cents | level, as asked; small palms at its foot |
+
+$0.41 for the four, first try each. All invented and typical: no real building is drawn. No words, no people, no
+border came back on any of them.
+
 ## News posts: real-looking photos (2026-11-24, the plan he approved)
 
 His words: news "has to objectively look different", "more actual pictures that look like images, and they can be
